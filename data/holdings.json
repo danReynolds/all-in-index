@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:03:42.894Z",
+  "generatedAt": "2026-11-30T06:02:55.411Z",
   "holdings": [
     {
       "slug": "aapl",
@@ -19330,13 +19330,13 @@
         "asOf": "2026-11-30",
         "anchorDate": "2025-10-10",
         "basePrice": 428000,
-        "latestPrice": 1110000,
+        "latestPrice": 1209000,
         "returns": {
           "1m": 0.4158878504672897,
           "3m": 0.75,
           "6m": 1.3995327102803738,
           "1y": 2.75,
-          "since": 1.5934579439252337
+          "since": 1.824766355140187
         },
         "history": [
           [
@@ -19564,8 +19564,8 @@
             1158000
           ],
           [
-            "2026-11-27",
-            1110000
+            "2026-11-30",
+            1209000
           ]
         ],
         "source": "yahoo"
@@ -19618,13 +19618,13 @@
         "asOf": "2026-11-30",
         "anchorDate": "2026-05-08",
         "basePrice": 268500,
-        "latestPrice": 179100,
+        "latestPrice": 187300,
         "returns": {
           "1m": 0.1005586592178771,
           "3m": -0.14338919925512103,
           "6m": -0.2927374301675978,
           "1y": null,
-          "since": -0.3329608938547486
+          "since": -0.30242085661080076
         },
         "history": [
           [
@@ -19812,8 +19812,8 @@
             170700
           ],
           [
-            "2026-11-27",
-            179100
+            "2026-11-30",
+            187300
           ]
         ],
         "source": "yahoo"
@@ -38982,21 +38982,21 @@
         ]
       },
       {
-        "slug": "spcx",
-        "company": "SpaceX",
-        "ticker": "SPCX",
-        "sourceSymbol": "SPCX",
-        "currency": "USD",
+        "slug": "000660.ks",
+        "company": "SK Hynix",
+        "ticker": "000660.KS",
+        "sourceSymbol": "000660.KS",
+        "currency": "KRW",
         "direction": "long",
         "callTypes": [
           "explicit_long"
         ],
-        "entryDate": "2026-06-12",
-        "entryPrice": 160.95,
-        "latestPrice": 133.59,
-        "sinceReturn": -0.1699906803355078,
-        "benchmarkReturn": 0.14530129576047313,
-        "alpha": -0.3152919760959809,
+        "entryDate": "2026-05-08",
+        "entryPrice": 1686000,
+        "latestPrice": 1209500,
+        "sinceReturn": -0.2826215895610913,
+        "benchmarkReturn": -0.012608118001138702,
+        "alpha": -0.2700134715599526,
         "hosts": [
           "Guest"
         ]
@@ -39013,30 +39013,30 @@
         ],
         "entryDate": "2026-05-08",
         "entryPrice": 268500,
-        "latestPrice": 179100,
-        "sinceReturn": -0.3329608938547486,
+        "latestPrice": 187500,
+        "sinceReturn": -0.3016759776536313,
         "benchmarkReturn": -0.012608118001138702,
-        "alpha": -0.3203527758536099,
+        "alpha": -0.2890678596524926,
         "hosts": [
           "Guest"
         ]
       },
       {
-        "slug": "000660.ks",
-        "company": "SK Hynix",
-        "ticker": "000660.KS",
-        "sourceSymbol": "000660.KS",
-        "currency": "KRW",
+        "slug": "spcx",
+        "company": "SpaceX",
+        "ticker": "SPCX",
+        "sourceSymbol": "SPCX",
+        "currency": "USD",
         "direction": "long",
         "callTypes": [
           "explicit_long"
         ],
-        "entryDate": "2026-05-08",
-        "entryPrice": 1686000,
-        "latestPrice": 1110000,
-        "sinceReturn": -0.3416370106761566,
-        "benchmarkReturn": -0.012608118001138702,
-        "alpha": -0.3290288926750179,
+        "entryDate": "2026-06-12",
+        "entryPrice": 160.95,
+        "latestPrice": 133.59,
+        "sinceReturn": -0.1699906803355078,
+        "benchmarkReturn": 0.14530129576047313,
+        "alpha": -0.3152919760959809,
         "hosts": [
           "Guest"
         ]
@@ -39649,9 +39649,9 @@
       "guest": "Brad Gerstner",
       "slug": "brad-gerstner",
       "calls": 4,
-      "followReturn": -0.23038064500412597,
+      "followReturn": -0.21018218391648927,
       "benchmarkReturn": -0.016413788355359643,
-      "alpha": -0.21396685664876633,
+      "alpha": -0.19376839556112962,
       "best": {
         "company": "SpaceX",
         "ticker": "SPCX",
@@ -39685,9 +39685,9 @@
           "slug": "000660.ks",
           "stance": "bull",
           "date": "2026-05-08",
-          "ret": -0.4365482233502538,
+          "ret": -0.3862944162436548,
           "benchmarkReturn": -0.012608118001138702,
-          "alpha": -0.4239401053491151
+          "alpha": -0.3736862982425161
         },
         {
           "company": "Samsung",
@@ -39695,9 +39695,9 @@
           "slug": "005930.ks",
           "stance": "bull",
           "date": "2026-05-08",
-          "ret": -0.3329608938547486,
+          "ret": -0.30242085661080076,
           "benchmarkReturn": -0.012608118001138702,
-          "alpha": -0.3203527758536099
+          "alpha": -0.28981273860966206
         }
       ]
     },
