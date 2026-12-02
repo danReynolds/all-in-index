@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T00:04:18.676Z",
+  "generatedAt": "2026-12-02T06:03:53.064Z",
   "episodes": [
     {
       "id": "E257",
@@ -389,7 +389,7 @@
           "quoteStartMs": 2143000,
           "ticker": "IPO",
           "direction": "up",
-          "sinceReturn": -0.040270549359768676,
+          "sinceReturn": -0.04027261462205706,
           "history": [
             [
               "2026-01-12",
@@ -617,7 +617,7 @@
             ],
             [
               "2026-12-01",
-              46.4701
+              46.47
             ]
           ],
           "proxyTicker": null,
@@ -2117,7 +2117,7 @@
           "quoteStartMs": 4801000,
           "ticker": "IPO",
           "direction": "up",
-          "sinceReturn": -0.040270549359768676,
+          "sinceReturn": -0.04027261462205706,
           "history": [
             [
               "2026-01-12",
@@ -2345,7 +2345,7 @@
             ],
             [
               "2026-12-01",
-              46.4701
+              46.47
             ]
           ],
           "proxyTicker": null,
@@ -2563,7 +2563,7 @@
           "quoteStartMs": 1742000,
           "ticker": "TSLA",
           "direction": "up",
-          "sinceReturn": 0.2781725028813818,
+          "sinceReturn": 0.2781852016165878,
           "history": [
             [
               "2025-01-06",
@@ -2819,7 +2819,7 @@
             },
             {
               "ticker": "GOOGL",
-              "sinceReturn": 0.5237212373647585
+              "sinceReturn": 0.5237466348351705
             }
           ]
         },
