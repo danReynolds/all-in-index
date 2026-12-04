@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T06:02:59.723Z",
+  "generatedAt": "2026-12-04T12:02:46.348Z",
   "holdings": [
     {
       "slug": "aapl",
@@ -19602,13 +19602,13 @@
         "asOf": "2026-12-04",
         "anchorDate": "2026-05-08",
         "basePrice": 268500,
-        "latestPrice": 189400,
+        "latestPrice": 188800,
         "returns": {
           "1m": 0.1005586592178771,
           "3m": -0.14338919925512103,
           "6m": -0.2927374301675978,
           "1y": null,
-          "since": -0.29459962756052144
+          "since": -0.2968342644320298
         },
         "history": [
           [
@@ -19805,7 +19805,7 @@
           ],
           [
             "2026-12-04",
-            189400
+            188800
           ]
         ],
         "source": "yahoo"
@@ -39107,10 +39107,10 @@
         ],
         "entryDate": "2026-05-08",
         "entryPrice": 1686000,
-        "latestPrice": 1252000,
-        "sinceReturn": -0.2574139976275207,
+        "latestPrice": 1253000,
+        "sinceReturn": -0.2568208778173191,
         "benchmarkReturn": 0.0021149101163200346,
-        "alpha": -0.25952890774384074,
+        "alpha": -0.25893578793363914,
         "hosts": [
           "Guest"
         ]
@@ -39127,10 +39127,10 @@
         ],
         "entryDate": "2026-05-08",
         "entryPrice": 268500,
-        "latestPrice": 189400,
-        "sinceReturn": -0.2945996275605214,
+        "latestPrice": 188800,
+        "sinceReturn": -0.29683426443202976,
         "benchmarkReturn": 0.0021149101163200346,
-        "alpha": -0.2967145376768414,
+        "alpha": -0.2989491745483498,
         "hosts": [
           "Guest"
         ]
@@ -39769,9 +39769,9 @@
       "guest": "Brad Gerstner",
       "slug": "brad-gerstner",
       "calls": 4,
-      "followReturn": -0.15344297496080633,
+      "followReturn": -0.15400163417868343,
       "benchmarkReturn": -0.001747506695566281,
-      "alpha": -0.15169546826524005,
+      "alpha": -0.15225412748311715,
       "best": {
         "company": "SpaceX",
         "ticker": "SPCX",
@@ -39815,9 +39815,9 @@
           "slug": "005930.ks",
           "stance": "bull",
           "date": "2026-05-08",
-          "ret": -0.2945996275605214,
+          "ret": -0.29683426443202976,
           "benchmarkReturn": 0.0021149101163200346,
-          "alpha": -0.2967145376768414
+          "alpha": -0.2989491745483498
         }
       ]
     },
