@@ -1,1035 +1,64 @@
 {
-  "generatedAt": "2026-12-05T00:03:13.907Z",
+  "generatedAt": "2026-12-05T06:04:19.781Z",
   "holdings": [
-    {
-      "slug": "aapl",
-      "company": "Apple",
-      "ticker": "AAPL",
-      "isPublic": true,
-      "theses": [
-        {
-          "id": "E298-aapl-Chamath-6",
-          "episodeId": "E298",
-          "episodeNumber": 298,
-          "episodeDate": "2026-11-20T22:14:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Chamath",
-          "stance": "neutral",
-          "conviction": "medium",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Chamath argues that companies like Apple which lack a full-stack AI strategy and rely on buybacks rather than bold investments signal they don't know what to invest in, making them vulnerable to investor rotation toward companies building AI megacorp infrastructure.",
-          "quote": "I think the market's going to punish you not by saying your stock is not good, but essentially by trading out of your stock to trade into those companies that are willing to take the risk.",
-          "quoteStartMs": 173794,
-          "topics": [
-            "capital allocation",
-            "AI disruption",
-            "buybacks",
-            "competitive moat"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E290-aapl-Chamath-6",
-          "episodeId": "E290",
-          "episodeNumber": 290,
-          "episodeDate": "2026-09-26T02:02:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Chamath",
-          "stance": "bear",
-          "conviction": "medium",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Chamath argues that AI agents like Muse and GrokBot threaten the App Store's 30% revenue share by enabling headless transactions that bypass the app store payment flow, putting significant pressure on that revenue stream.",
-          "quote": "Things like Grokbot and Muse really put the App Store and its 30% rev share on notice. Because all of a sudden, what you do is you force many of these services to exist headlessly, right, where the UI is less important.",
-          "quoteStartMs": 4466000,
-          "topics": [
-            "App Store",
-            "AI agents",
-            "revenue risk",
-            "platform disruption"
-          ],
-          "attributionConfidence": "low"
-        },
-        {
-          "id": "E275-aapl-Jason-5",
-          "episodeId": "E275",
-          "episodeNumber": 275,
-          "episodeDate": "2026-05-29T22:23:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Jason",
-          "stance": "bull",
-          "conviction": "medium",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Jason argues Apple is the dark horse in AI because its principled data-sovereignty stance and powerful M-series hardware (M5, Mac Studio) position it uniquely to run open-source models locally, giving it a key role in intelligence sovereignty.",
-          "quote": "This is why I think Apple is just the dark horse in this entire race. If there is an open-source product that can run on this hardware, the M5s, the 48 gigs, 128 gigs, the new Mac Studio coming out with supposedly a terabyte, that changes t",
-          "quoteStartMs": 2383144,
-          "topics": [
-            "AI",
-            "open source",
-            "data sovereignty",
-            "hardware"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E273-aapl-Friedberg-6",
-          "episodeId": "E273",
-          "episodeNumber": 273,
-          "episodeDate": "2026-05-15T21:21:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Friedberg",
-          "stance": "neutral",
-          "conviction": "medium",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Friedberg argues Apple's massive install base in personal data (mail, calendar, photos) gives it a strong foundation to build a killer personal AI assistant, though it will face formidable competition from Google.",
-          "quote": "Apple obviously has an embedded install piece. How many people are using Apple services for doing all of their mail, for calendaring, for storing their information?... billions. Yeah. So that may end up becoming kind of the way that the",
-          "quoteStartMs": 3214937,
-          "topics": [
-            "AI assistant",
-            "competitive positioning",
-            "personal data"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E273-aapl-Jason-5",
-          "episodeId": "E273",
-          "episodeNumber": 273,
-          "episodeDate": "2026-05-15T21:21:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Jason",
-          "stance": "bull",
-          "conviction": "medium",
-          "callType": "selection",
-          "excludeReason": null,
-          "scoreNote": "Named as explicit pick ('my choice for the next year') in context of AI positioning discussion.",
-          "sectorProxy": null,
-          "summary": "Jason argues Apple has the clearest path to becoming a top AI player via local models on its extraordinary hardware, and names it as his pick for the next year.",
-          "quote": "Apple has the clearest path to becoming, you know, a top 2 or 3 player in AI simply by buying something like Perplexity or Mistral or, or, or some AI lab. And then using their hardware footprint, which is extraordinary… I think Apple's my c",
-          "quoteStartMs": 3259120,
-          "topics": [
-            "AI hardware",
-            "local models",
-            "valuation",
-            "M&A"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E272-aapl-Chamath-8",
-          "episodeId": "E272",
-          "episodeNumber": 272,
-          "episodeDate": "2026-05-08T22:16:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Chamath",
-          "stance": "neutral",
-          "conviction": "medium",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Chamath disagrees with Jason's 'penalty' framing — he believes Apple, Google, Meta, and Amazon are all fairly valued at current levels; it is Elon's companies that receive a premium for innovation, not that the others are discounted.",
-          "quote": "There is no world in which Google and Meta and Apple and Amazon could be viewed as being penalized in valuation. There is very clearly a world where Elon gets a massive premium because he's innovating.",
-          "quoteStartMs": 1585220,
-          "topics": [
-            "valuation",
-            "innovation premium"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E272-aapl-Jason-7",
-          "episodeId": "E272",
-          "episodeNumber": 272,
-          "episodeDate": "2026-05-08T22:16:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Jason",
-          "stance": "bear",
-          "conviction": "medium",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Jason argues Apple is being penalized in its valuation because it has stopped innovating — shutting down AI and self-driving initiatives — and lacks a visionary like Elon or Steve Jobs to drive a future product pipeline.",
-          "quote": "If you look at their track record, and I think this is why we had a change there, is they have not done anything innovative. And in fact, the things they were doing that were innovating in AI or self-driving cars, they shut down They won't",
-          "quoteStartMs": 1552820,
-          "topics": [
-            "valuation",
-            "innovation",
-            "competitive position"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E270-aapl-Chamath-8",
-          "episodeId": "E270",
-          "episodeNumber": 270,
-          "episodeDate": "2026-04-24T21:20:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Chamath",
-          "stance": "mixed",
-          "conviction": "medium",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Chamath praises Tim Cook's stewardship — massive buybacks, silicon transition, capital efficiency — but warns that Apple's dependence on high per-unit iPhone pricing is at risk as AI opens a heterogeneous device world that erodes its moat.",
-          "quote": "the problem is if you get too addicted to a single thing that has an incredibly juicy profit margin and great stickiness and the ability to raise price, It's a hard drug to get off of. I think really what John Ternus has to do is figure out",
-          "quoteStartMs": 3374230,
-          "topics": [
-            "AI disruption",
-            "moat",
-            "valuation",
-            "hardware"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E238-aapl-Friedberg-3",
-          "episodeId": "E238",
-          "episodeNumber": 238,
-          "episodeDate": "2025-08-09T15:40:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Friedberg",
-          "stance": "neutral",
-          "conviction": "medium",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Friedberg pushes back on Apple bear thesis, arguing rumors of Apple's decline are perennial and have always proven wrong, citing the iPad's initially mocked reception that became a massive success, and urges against counting them out.",
-          "quote": "Rumors of Apple's demise are 30 years old, okay? This is every year the same story. Lack of innovation, copycatting... I would not count Apple out. There's a system there that's built unlike any other in corporate history.",
-          "quoteStartMs": 5770000,
-          "topics": [
-            "innovation",
-            "product cycles",
-            "long-term resilience"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E238-aapl-Guest-2",
-          "episodeId": "E238",
-          "episodeNumber": 238,
-          "episodeDate": "2025-08-09T15:40:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Guest",
-          "stance": "bear",
-          "conviction": "high",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Gavin Baker is sharply critical of Apple's AI strategy, arguing the company has squandered capital on buybacks instead of investing in AI capabilities, resulting in terrible AI products and a baffling lack of execution that makes it appear they are 'trying to lose.'",
-          "quote": "I'm just shocked at their inaction and ineptitude in AI, how bad the products are from a user perspective. I mean, they're, they're terrible... it almost feels like they're trying to lose.",
-          "quoteStartMs": 5628000,
-          "topics": [
-            "AI",
-            "capital allocation",
-            "buybacks",
-            "product execution"
-          ],
-          "attributionConfidence": "high",
-          "guestName": "Gavin Baker"
-        },
-        {
-          "id": "E235-aapl-Guest-7",
-          "episodeId": "E235",
-          "episodeNumber": 235,
-          "episodeDate": "2025-07-11T21:28:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Guest",
-          "stance": "neutral",
-          "conviction": "medium",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Travis (Guest/Kalanick) acknowledges Apple's AI performance has been 'absolutely miserable' but notes that vertical integration keeps the company worth trillions despite missing the most important technology breakthrough in 70 years.",
-          "quote": "Despite missing the AI wave, still a pretty good company from any empirical standpoint. I mean, like, the performance is absolutely miserable on the most important technology breakthrough of the last 70 years, but the company's still alive",
-          "quoteStartMs": 2693711,
-          "topics": [
-            "vertical integration",
-            "AI miss",
-            "valuation"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E232-aapl-Guest-11",
-          "episodeId": "E232",
-          "episodeNumber": 232,
-          "episodeDate": "2025-06-21T02:53:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Guest",
-          "stance": "mixed",
-          "conviction": "medium",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Thomas LaFont sees Apple in a structurally weakened AI position — it no longer controls silicon or foundation models as it did in mobile — but argues it's too early to count them out given their $3T market cap, user monopoly, and the possibility of a bold acquisition like OpenAI.",
-          "quote": "they're the opposite, right? They don't control... the silicon, they don't control the underlying models. Um, and so now they're back to maybe... the PC makers who didn't control the OS... I think it's way too early to count them out.",
-          "quoteStartMs": 2766000,
-          "topics": [
-            "AI strategy",
-            "competitive position",
-            "M&A"
-          ],
-          "attributionConfidence": "high",
-          "guestName": "Thomas Laffont"
-        },
-        {
-          "id": "E232-aapl-Chamath-10",
-          "episodeId": "E232",
-          "episodeNumber": 232,
-          "episodeDate": "2025-06-21T02:53:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Chamath",
-          "stance": "bear",
-          "conviction": "high",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Chamath argues Apple is transitioning into a cash cow with no viable path to AI leadership — it can't attract top AI talent, its revenue growth is stalling, and its culture of optimizing for incremental hardware revenue prevents the bold innovation needed to compete in the AI era.",
-          "quote": "I don't think they have any chance of anything. Okay.",
-          "quoteStartMs": 3086700,
-          "topics": [
-            "AI strategy",
-            "talent",
-            "innovation",
-            "competitive position"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E209-aapl-Jason-20",
-          "episodeId": "E209",
-          "episodeNumber": 209,
-          "episodeDate": "2025-01-04T00:23:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Jason",
-          "stance": "neutral",
-          "conviction": "medium",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Jason argues Apple Intelligence is a failure — worse than competitors — and that Apple is losing ground to Google's Gemini AI, undermining its AI narrative.",
-          "quote": "Apple Intelligence is even worse than Copilot, which is saying something... Apple gets it wrong every fucking time. It's a piece of garbage. It's a disgrace.",
-          "quoteStartMs": 3454000,
-          "topics": [
-            "Apple Intelligence",
-            "AI competition",
-            "product failure"
-          ],
-          "attributionConfidence": "low"
-        },
-        {
-          "id": "E207-aapl-Chamath-2",
-          "episodeId": "E207",
-          "episodeNumber": 207,
-          "episodeDate": "2024-12-13T16:58:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Chamath",
-          "stance": "neutral",
-          "conviction": "medium",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Chamath argues Apple's iOS 18 has core structural issues making the iPhone 10–30% less usable, reflecting a failure in basic user acceptance testing that points to a meaningful deterioration in product quality.",
-          "quote": "It's literally not just photos. It's like the phone doesn't work. So there are just core structural issues with this operating system now that makes the iPhone maybe 10 to 30% less usable. And that's really frustrating.",
-          "quoteStartMs": 3040542,
-          "topics": [
-            "product quality",
-            "iOS",
-            "software execution"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E207-aapl-Guest-1",
-          "episodeId": "E207",
-          "episodeNumber": 207,
-          "episodeDate": "2024-12-13T16:58:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Guest",
-          "stance": "mixed",
-          "conviction": "high",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Keith Rabois is bullish on Apple's long-term competitive position due to its unmatched vertical integration of hardware and software, but warns the company is showing a cultural decay function — losing taste without data scaffolding as a backstop — that could eventually allow a competitor to find an angle to displace it, particularly on the AI battleground.",
-          "quote": "Apple has a lot of competitive advantages that they've been actually leveraging for about 15 years now... now you're seeing some of the manifestations though of a competitive strategy that gives you incredible advantages is you get very",
-          "quoteStartMs": 2877000,
-          "topics": [
-            "vertical integration",
-            "competitive moat",
-            "AI",
-            "product quality"
-          ],
-          "attributionConfidence": "high",
-          "guestName": "Keith Rabois"
-        },
-        {
-          "id": "E201-aapl-Friedberg-10",
-          "episodeId": "E201",
-          "episodeNumber": 201,
-          "episodeDate": "2024-10-25T22:51:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Friedberg",
-          "stance": "bear",
-          "conviction": "medium",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Friedberg argues Apple, like Starbucks, has hit a revenue maximization ceiling — most recognized brand on earth, Vision Pro failed, limited pricing upside — so multiple compression lies ahead as growth stalls.",
-          "quote": "What happens when a company gets to this level of maturity, much like has happened with Apple, is the multiples compress.",
-          "quoteStartMs": 5392752,
-          "topics": [
-            "valuation",
-            "multiple compression",
-            "growth ceiling",
-            "maturity"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E201-aapl-Chamath-9",
-          "episodeId": "E201",
-          "episodeNumber": 201,
-          "episodeDate": "2024-10-25T22:51:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Chamath",
-          "stance": "mixed",
-          "conviction": "medium",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Chamath sees Apple as still able to run its free-cash-flow-and-buyback playbook for another decade without GLP-1-style competitive disruption, but personally criticizes iOS 18's sloppy product quality as evidence of complacency, suggesting diminishing care from a company making too much money to bother.",
-          "quote": "Apple can still be at the point that you described earlier, which is let me just maximize free cash flow generation, which is what they do. And then let me allocate that back to shareholders via buybacks, which is also what they do. So they",
-          "quoteStartMs": 5414319,
-          "topics": [
-            "free cash flow",
-            "buybacks",
-            "product quality",
-            "maturity"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E194-aapl-Sacks-3",
-          "episodeId": "E194",
-          "episodeNumber": 194,
-          "episodeDate": "2024-08-30T15:04:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Sacks",
-          "stance": "neutral",
-          "conviction": "medium",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Sacks argues Apple's App Store practices—mandatory routing, no sideloading, and a 30% take rate—are anti-competitive and should be cracked down on by regulators, posing a risk to Apple's high-margin services business.",
-          "quote": "Apple, really good example, because they drive everything through the App Store. You're not allowed to do sideloading. They want to take, what is it, 30% piece of any sales.",
-          "quoteStartMs": 2270982,
-          "topics": [
-            "antitrust",
-            "App Store",
-            "regulation",
-            "services revenue"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E194-aapl-Guest-2",
-          "episodeId": "E194",
-          "episodeNumber": 194,
-          "episodeDate": "2024-08-30T15:04:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Guest",
-          "stance": "neutral",
-          "conviction": "medium",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Reid Hoffman identifies Apple's App Store as the prime antitrust target among big tech, arguing that mandatory use of the App Store and its payment mechanism quells startup innovation and represents anti-competitive behavior that regulators should address, creating a meaningful legal/regulatory risk to Apple's high-margin services revenue.",
-          "quote": "the prime candidate is likely to be, and I'm speaking as an individual and as a venture capitalist here, is Apple with the App Store, right?… You have to use App Store. You have to use the payment mechanism… that quells a ton of startup inn",
-          "quoteStartMs": null,
-          "topics": [
-            "antitrust",
-            "App Store",
-            "regulation",
-            "services revenue"
-          ],
-          "attributionConfidence": "high",
-          "guestName": "Reid Hoffman"
-        },
-        {
-          "id": "E191-aapl-Friedberg-1",
-          "episodeId": "E191",
-          "episodeNumber": 191,
-          "episodeDate": "2024-08-09T20:20:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Friedberg",
-          "stance": "bear",
-          "conviction": "medium",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Friedberg argues Apple faces deep regulatory risks — loss of Google's $20B TAC payment, China manufacturing/sales exposure, App Store fee scrutiny — because unlike Berkshire's other holdings it is not yet a regulated monopoly, making the transition to regulated status financially painful.",
-          "quote": "Apple is facing very deep and severe financial impact from the regulatory authorities that are overseeing the business. So if you look at the Google antitrust, right, we're going to get into the Google deal in a sec. Yeah, there's a real re",
-          "quoteStartMs": 2978820,
-          "topics": [
-            "regulation",
-            "antitrust",
-            "App Store",
-            "China risk"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E191-aapl-Chamath-0",
-          "episodeId": "E191",
-          "episodeNumber": 191,
-          "episodeDate": "2024-08-09T20:20:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Chamath",
-          "stance": "bear",
-          "conviction": "medium",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Chamath argues Apple is 'a little bit wayward' as an unregulated monopoly/duopoly that doesn't know what to do with its position, and warns holders to sensitize valuation for the potential loss of Google's $20B annual TAC payment if the antitrust ruling stands — a hit worth up to half a trillion to a trillion dollars.",
-          "quote": "Apple is sort of a little bit wayward. It is a company with an effective and unregulated monopoly or duopoly that doesn't really know what to do.",
-          "quoteStartMs": 3237958,
-          "topics": [
-            "antitrust",
-            "valuation",
-            "regulation",
-            "Google TAC"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E187-aapl-Sacks-3",
-          "episodeId": "E187",
-          "episodeNumber": 187,
-          "episodeDate": "2024-07-12T05:09:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Sacks",
-          "stance": "bull",
-          "conviction": "high",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Sacks believes iPhone 16 with LLM-powered Siri will trigger a major upgrade cycle, driving a significant revenue catalyst for Apple — contingent on Apple using its own on-device LLM rather than routing data to a third party.",
-          "quote": "when Apple comes out with iPhone 16, you know, with LLM-powered Siri, assuming they do a decent job with that. I, it's gonna lead to a huge upgrade cycle. I mean, I'm still on an iPhone 13 because I haven't seen a reason to upgrade. I will",
-          "quoteStartMs": 2124008,
-          "topics": [
-            "AI",
-            "iPhone upgrade cycle",
-            "product catalyst",
-            "revenue"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E183-aapl-Sacks-3",
-          "episodeId": "E183",
-          "episodeNumber": 183,
-          "episodeDate": "2024-06-14T21:58:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Sacks",
-          "stance": "mixed",
-          "conviction": "medium",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Sacks acknowledges the market liked Apple's AI announcement and that Apple did exactly what he recommended — reinventing Siri as an LLM agent — but raises serious concerns about the privacy and competitive implications of opening the OS to OpenAI, which could undermine Apple's walled-garden advantage.",
-          "quote": "Apple did exactly what I said they should do last week, which was to reinvent Siri as an LLM with the ability, with the capability to reach into apps as an agent and take actions on the user's behalf. That's what they effectively announced.",
-          "quoteStartMs": 2839936,
-          "topics": [
-            "AI",
-            "Apple Intelligence",
-            "OpenAI partnership",
-            "privacy",
-            "competitive moat"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E183-aapl-Jason-2",
-          "episodeId": "E183",
-          "episodeNumber": 183,
-          "episodeDate": "2024-06-14T21:58:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Jason",
-          "stance": "bull",
-          "conviction": "high",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Jason argues Apple's AI announcement, especially the AI-powered Siri with app-layer agent capabilities and the ChatGPT integration, positions Apple to win the AI consumer market and drive a new device upgrade cycle.",
-          "quote": "I think this means that Apple is going to win the AI consumer. There is a deal with ChatGPT that I'll get your feedback on, gentlemen, in a moment.",
-          "quoteStartMs": 2515950,
-          "topics": [
-            "AI",
-            "Apple Intelligence",
-            "Siri",
-            "upgrade cycle"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E182-aapl-Sacks-4",
-          "episodeId": "E182",
-          "episodeNumber": 182,
-          "episodeDate": "2024-06-07T19:02:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Sacks",
-          "stance": "neutral",
-          "conviction": "medium",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Sacks is positive on the Apple-OpenAI Siri integration, arguing that combining ChatGPT-4o's language capabilities with iPhone's native speed and app API access could make Siri genuinely useful as an agent for the first time.",
-          "quote": "If you give it the power of the best OpenAI model and then the speed of running it natively on the iPhone... and then you give it access to the internal APIs you're using to control apps. That could be really powerful because now Siri",
-          "quoteStartMs": 3867000,
-          "topics": [
-            "AI integration",
-            "Siri",
-            "product strategy"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E182-aapl-Chamath-3",
-          "episodeId": "E182",
-          "episodeNumber": 182,
-          "episodeDate": "2024-06-07T19:02:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Chamath",
-          "stance": "bear",
-          "conviction": "medium",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Chamath is skeptical that the Apple-OpenAI iPhone integration will reinvigorate the iPhone upgrade cycle, arguing the right AI form factor hasn't been discovered yet and expensive iPhones aren't the answer.",
-          "quote": "The idea that Apple with this $1,000 device is all of a sudden going to figure out that this is why you're gonna upgrade, I think is pretty speculative. And I think they're going to be disappointed.",
-          "quoteStartMs": 4023052,
-          "topics": [
-            "AI integration",
-            "iPhone",
-            "product strategy",
-            "upgrade cycle"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E178-aapl-Chamath-2",
-          "episodeId": "E178",
-          "episodeNumber": 178,
-          "episodeDate": "2024-05-10T19:47:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Chamath",
-          "stance": "bear",
-          "conviction": "medium",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Chamath argues Apple has too much cash with no ideas, lacks the M&A muscle to deploy it, and missed category-defining opportunities like the car — pointing to Buffett quietly selling $20B of shares as a telling signal.",
-          "quote": "It's an incredible business that has so much money with nothing to do. They're probably just going to buy back the stock. Just a total waste.",
-          "quoteStartMs": 4919000,
-          "topics": [
-            "capital allocation",
-            "innovation",
-            "M&A",
-            "Buffett"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E178-aapl-Sacks-1",
-          "episodeId": "E178",
-          "episodeNumber": 178,
-          "episodeDate": "2024-05-10T19:47:00.000Z",
-          "company": "Apple",
-          "ticker": "AAPL",
-          "isPublic": true,
-          "host": "Sacks",
-          "stance": "bear",
-          "conviction": "medium",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Sacks argues Apple has run out of in-house innovation — exemplified by the iPad merely getting thinner — and with an inability to execute meaningful M&A, its growth options are structurally limited.",
-          "quote": "Well, if you're running out of in-house innovation and you can't do M&A, then your options are kind of limited. I mean, I do think that the fact that the big news out of Apple is the iPad's getting thinner does represent kind of the end of",
-          "quoteStartMs": 4999270,
-          "topics": [
-            "innovation",
-            "M&A",
-            "product cycle",
-            "valuation"
-          ],
-          "attributionConfidence": "high"
-        }
-      ],
-      "synthesis": "The hosts are broadly skeptical of Apple's long-term competitive positioning, with the central concern being its failure to establish AI leadership despite enormous cash reserves and an unmatched hardware and user-base advantage. Chamath and Friedberg are the most consistently bearish, citing stalling revenue growth, the looming loss of Google's ~$20B TAC payment, deteriorating product quality in iOS 18, and a capital-allocation strategy of buybacks that signals a lack of strategic vision rather than bold investment in AI. Sacks evolved from bearish (innovation exhaustion, M&A limitations) to cautiously bullish around the iPhone 16 upgrade cycle thesis tied to LLM-powered Siri, while also flagging antitrust risk to the App Store's high-margin services revenue — a concern shared by Friedberg and guest Reid Hoffman. Jason is the most consistently optimistic, arguing Apple's hardware footprint, data sovereignty stance, and potential AI acquisitions (e.g., Perplexity or Mistral) give it a credible path to becoming a top-tier AI player, a view guests Thomas LaFont and Friedberg partially echo by cautioning against counting Apple out given its install base and vertical integration — though guests Gavin Baker and Travis Kalanick sharply criticized Apple's AI execution as among the worst of any major tech company.",
-      "netStance": "bull",
-      "firstMentioned": "2024-05-10T19:47:00.000Z",
-      "lastMentioned": "2026-11-20T22:14:00.000Z",
-      "mentionCount": 29,
-      "market": {
-        "ticker": "AAPL",
-        "sourceSymbol": "AAPL",
-        "currency": "USD",
-        "asOf": "2026-12-05",
-        "anchorDate": "2024-05-10",
-        "basePrice": 183.05,
-        "latestPrice": 345.87,
-        "returns": {
-          "1m": 0.055012291723572755,
-          "3m": 0.18836383501775464,
-          "6m": 0.22496585632340876,
-          "1y": 0.1515432941819174,
-          "since": 0.8894837476099425
-        },
-        "history": [
-          [
-            "2024-05-10",
-            183.05
-          ],
-          [
-            "2024-05-28",
-            189.99
-          ],
-          [
-            "2024-06-12",
-            213.07
-          ],
-          [
-            "2024-06-28",
-            210.62
-          ],
-          [
-            "2024-07-16",
-            234.82
-          ],
-          [
-            "2024-07-31",
-            222.08
-          ],
-          [
-            "2024-08-15",
-            224.72
-          ],
-          [
-            "2024-08-30",
-            229
-          ],
-          [
-            "2024-09-17",
-            216.79
-          ],
-          [
-            "2024-10-02",
-            226.78
-          ],
-          [
-            "2024-10-17",
-            232.15
-          ],
-          [
-            "2024-11-01",
-            222.91
-          ],
-          [
-            "2024-11-18",
-            228.02
-          ],
-          [
-            "2024-12-04",
-            243.01
-          ],
-          [
-            "2024-12-19",
-            249.79
-          ],
-          [
-            "2025-01-07",
-            242.21
-          ],
-          [
-            "2025-01-24",
-            222.78
-          ],
-          [
-            "2025-02-10",
-            227.65
-          ],
-          [
-            "2025-02-26",
-            240.36
-          ],
-          [
-            "2025-03-13",
-            209.68
-          ],
-          [
-            "2025-03-28",
-            217.9
-          ],
-          [
-            "2025-04-14",
-            202.52
-          ],
-          [
-            "2025-04-30",
-            212.5
-          ],
-          [
-            "2025-05-15",
-            211.45
-          ],
-          [
-            "2025-06-02",
-            201.7
-          ],
-          [
-            "2025-06-17",
-            195.64
-          ],
-          [
-            "2025-07-03",
-            213.55
-          ],
-          [
-            "2025-07-21",
-            212.48
-          ],
-          [
-            "2025-08-05",
-            202.92
-          ],
-          [
-            "2025-08-20",
-            226.01
-          ],
-          [
-            "2025-09-05",
-            239.69
-          ],
-          [
-            "2025-09-22",
-            256.08
-          ],
-          [
-            "2025-10-07",
-            256.48
-          ],
-          [
-            "2025-10-22",
-            258.45
-          ],
-          [
-            "2025-11-06",
-            269.77
-          ],
-          [
-            "2025-11-21",
-            271.49
-          ],
-          [
-            "2025-12-09",
-            277.18
-          ],
-          [
-            "2025-12-24",
-            273.81
-          ],
-          [
-            "2026-01-12",
-            260.25
-          ],
-          [
-            "2026-01-28",
-            256.44
-          ],
-          [
-            "2026-02-12",
-            261.73
-          ],
-          [
-            "2026-03-02",
-            264.72
-          ],
-          [
-            "2026-03-17",
-            254.23
-          ],
-          [
-            "2026-04-01",
-            255.63
-          ],
-          [
-            "2026-04-17",
-            270.23
-          ],
-          [
-            "2026-05-04",
-            276.83
-          ],
-          [
-            "2026-05-19",
-            298.97
-          ],
-          [
-            "2026-06-04",
-            311.23
-          ],
-          [
-            "2026-06-22",
-            297.01
-          ],
-          [
-            "2026-07-08",
-            313.39
-          ],
-          [
-            "2026-07-23",
-            321.66
-          ],
-          [
-            "2026-08-07",
-            313.33
-          ],
-          [
-            "2026-08-24",
-            310.34
-          ],
-          [
-            "2026-09-09",
-            315.34
-          ],
-          [
-            "2026-09-24",
-            335.92
-          ],
-          [
-            "2026-10-09",
-            336.64
-          ],
-          [
-            "2026-10-26",
-            343.91
-          ],
-          [
-            "2026-11-10",
-            348.51
-          ],
-          [
-            "2026-11-25",
-            355.58
-          ],
-          [
-            "2026-12-04",
-            345.87
-          ]
-        ],
-        "source": "yahoo"
-      },
-      "description": "Designs and sells consumer electronics, software, and services including iPhone, Mac, and App Store.",
-      "domain": "apple.com"
-    },
     {
       "slug": "nvda",
       "company": "Nvidia",
       "ticker": "NVDA",
       "isPublic": true,
       "theses": [
+        {
+          "id": "E299-nvda-Chamath-1",
+          "episodeId": "E299",
+          "episodeNumber": 299,
+          "episodeDate": "2026-12-05T00:24:00.000Z",
+          "company": "Nvidia",
+          "ticker": "NVDA",
+          "isPublic": true,
+          "host": "Chamath",
+          "stance": "bear",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Chamath argues that the Jensen Huang controversy has permanently damaged Nvidia's standing — credit markets are flashing risk and not recovering even after his reinstatement — and that suppliers and customers are now hedging against single-source dependency, creating lasting competitive pressure on Nvidia.",
+          "quote": "the world of 3 weeks ago when Jensen was the king of the king of the kings, will not come back even with him at the helm of the company. And you can see that in the financial markets… credit spreads have risen since the announcement to when",
+          "quoteStartMs": 1810376,
+          "topics": [
+            "credit markets",
+            "key-man risk",
+            "supply chain diversification",
+            "valuation"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E299-nvda-Sacks-0",
+          "episodeId": "E299",
+          "episodeNumber": 299,
+          "episodeDate": "2026-12-05T00:24:00.000Z",
+          "company": "Nvidia",
+          "ticker": "NVDA",
+          "isPublic": true,
+          "host": "Sacks",
+          "stance": "neutral",
+          "conviction": "high",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Sacks argues Jensen Huang is essential to Nvidia's strategic importance in the AI race, that removing him would destabilize the company and hand China an advantage, and that Nvidia's chips give the US a multi-year lead at the infrastructure layer of the AI stack.",
+          "quote": "He created a chip that has given us a multi-year lead in the AI race at that layer of the stack... Nvidia is one of our most important companies. It's certainly one of the most strategic companies in the AI race.",
+          "quoteStartMs": 986562,
+          "topics": [
+            "AI leadership",
+            "geopolitics",
+            "key-man risk",
+            "chip dominance"
+          ],
+          "attributionConfidence": "high"
+        },
         {
           "id": "E298-nvda-Jason-3",
           "episodeId": "E298",
@@ -2298,11 +1327,11 @@
           "attributionConfidence": "high"
         }
       ],
-      "synthesis": "The hosts hold a broadly bullish but contested long-term view on Nvidia, with the clearest agreement around its near-term hardware dominance, Jensen Huang's exceptional execution, and the sustained strength of AI compute demand. Sacks and multiple guests (Baker, LaFont, Gerstner, Sian) consistently argue the GPU moat is deep, the product cadence is accelerating, and demand will absorb all supply — with Baker going furthest, calling Nvidia cheap on real earnings and the \"$500B AI financing platform\" a capital-light masterstroke. Chamath is the most volatile voice, oscillating between bearish (DeepSeek breaking CUDA lock-in, China revenue exposure, hype-cycle exhaustion, over-earning era ending) and bullish (Grok-3 justifying capex, Hugging Face acquisition as a historic move, supply chain control), while Friedberg occupies a consistently cautionary lane, flagging hyperscaler concentration risk, purpose-built chip erosion, and a low-probability but high-severity Huawei competitive threat. The main fault lines are whether Nvidia's moat is durable against software-level workarounds and alternative architectures (Chamath and Friedberg skeptical, Sacks and guests largely dismissive), and whether China export policy represents an existential revenue risk or a manageable line-drawing exercise (Chamath alarmed at ~47% China-linked revenue; Sacks and Baker treating the H20 reversal as net positive).",
-      "netStance": "mixed",
+      "synthesis": "The hosts collectively view Nvidia as the undisputed dominant force in AI infrastructure, but with sharply diverging views on the durability of that dominance. Across nearly all time periods, there is broad agreement that Nvidia's GPU architecture, full-stack ecosystem, and Jensen Huang's strategic execution have given it an extraordinary and difficult-to-replicate position — with guests like Gavin Baker, Thomas LaFont, and Brad Gerstner, as well as Jason and Chamath at various points, all affirming its near-monopoly on incremental AI data center revenue. However, Chamath has been the most consistently conflicted voice, oscillating between bearish concerns — including customer concentration risk, China revenue exposure (~47%), DeepSeek eroding CUDA lock-in, the hype cycle peaking, and the \"over-earning era\" ending amid governance turmoil — and bullish reversals tied to pre-training gains (Grok 3), Nvidia's supply chain control, the Hugging Face acquisition, and Jensen's unmatched industry insight. Friedberg maintains a structurally cautious stance throughout, flagging hyperscaler concentration risk, purpose-built chip competition, and a low-probability but high-severity threat from Chinese semiconductor alternatives (Huawei), while Sacks is generally the most consistently bullish among the regulars, arguing Nvidia's moat is deeper than Cisco's, that chip generational improvements of 3–4x annually justify CapEx buildout, and that compute demand from agents and robotics will continue to grow — though he most recently raised a bearish flag around Jensen Huang's indispensability to Nvidia's development tempo.",
+      "netStance": "bull",
       "firstMentioned": "2024-05-24T20:15:00.000Z",
-      "lastMentioned": "2026-11-20T22:14:00.000Z",
-      "mentionCount": 49,
+      "lastMentioned": "2026-12-05T00:24:00.000Z",
+      "mentionCount": 51,
       "market": {
         "ticker": "NVDA",
         "sourceSymbol": "NVDA",
@@ -2560,6 +1589,1452 @@
       },
       "description": "Designs GPUs and system-on-chip units for gaming, data centers, and AI computing workloads.",
       "domain": "nvidia.com"
+    },
+    {
+      "slug": "ibit",
+      "company": "Bitcoin",
+      "ticker": "IBIT",
+      "isPublic": true,
+      "theses": [
+        {
+          "id": "E299-bitcoin-Chamath-2",
+          "episodeId": "E299",
+          "episodeNumber": 299,
+          "episodeDate": "2026-12-05T00:24:00.000Z",
+          "company": "Bitcoin",
+          "ticker": "IBIT",
+          "isPublic": true,
+          "host": "Chamath",
+          "stance": "bear",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Chamath suggests the smart money now views Bitcoin being hacked/broken via cryptographic advances as a question of 'when, not if,' implying a bearish long-term outlook for Bitcoin's security model.",
+          "quote": "Bitcoin's price behavior tells you that the smart money is now more on the posture of when, not if.",
+          "quoteStartMs": 5118000,
+          "topics": [
+            "cryptography",
+            "quantum computing",
+            "Bitcoin security"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E218-btc-usd-Sacks-5",
+          "episodeId": "E218",
+          "episodeNumber": 218,
+          "episodeDate": "2025-03-08T00:58:00.000Z",
+          "company": "Bitcoin",
+          "ticker": "IBIT",
+          "isPublic": true,
+          "host": "Sacks",
+          "stance": "neutral",
+          "conviction": "high",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": "Not scored: The quote describes Bitcoin's properties and Sacks' historical purchase at $120, but Sacks' role here is as a policy architect explaining the reserve structure, not making a personal portfolio call. His crypto positions were divested before day one of the administration. The 'explicit_long' label is not supported — the quote does not contain Sacks' own current transaction or selection language naming Bitcoin as his trade. The historical purchase anecdote is context, not a current actionable call.",
+          "sectorProxy": null,
+          "summary": "Sacks has been long Bitcoin since 2011 (~$120), views it as uniquely decentralized, secure, and widely accepted as digital gold, and now as White House crypto czar is architecting a strategic Bitcoin reserve that prohibits the government from selling it.",
+          "quote": "Bitcoin's the original cryptocurrency… It's the only one that doesn't have an issuer. It's very decentralized… I remember back in 2011, I think it's the first time I bought a Bitcoin. I think it was at $120. Now it's at $90,000.",
+          "quoteStartMs": 6037368,
+          "topics": [
+            "Bitcoin",
+            "crypto reserve",
+            "store of value",
+            "digital gold"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E204-bitcoin-Chamath-0",
+          "episodeId": "E204",
+          "episodeNumber": 204,
+          "episodeDate": "2024-11-16T16:55:00.000Z",
+          "company": "Bitcoin",
+          "ticker": "IBIT",
+          "isPublic": true,
+          "host": "Chamath",
+          "stance": "bull",
+          "conviction": "high",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Chamath views Bitcoin as the top risk-asset trade he called at the start of the year, treating it currently as a dollar-correlated gold proxy rather than an independent store of value, while believing it will eventually become a non-speculative store of value within his lifetime.",
+          "quote": "what did I say at the beginning of the year was going to be the biggest risk asset winning trade? Yeah, it's great. Bitcoin's great.",
+          "quoteStartMs": 841599,
+          "topics": [
+            "Bitcoin",
+            "risk assets",
+            "store of value",
+            "macro"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E201-bitcoin-Chamath-5",
+          "episodeId": "E201",
+          "episodeNumber": 201,
+          "episodeDate": "2024-10-25T22:51:00.000Z",
+          "company": "Bitcoin",
+          "ticker": "IBIT",
+          "isPublic": true,
+          "host": "Chamath",
+          "stance": "bull",
+          "conviction": "high",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": "Not scored: Chamath's quote is verbatim and carries an explicit bull economic claim — Bitcoin will be the 'resounding inflation hedge asset for the next 50 or 100 years' — but this is forward analytical commentary, not a stated current position or named pick answering a positioning prompt. Should be callType=view.",
+          "sectorProxy": null,
+          "summary": "Chamath argues Bitcoin is the 'resounding inflation hedge asset for the next 50 or 100 years,' having called it as the breakout asset at the start of the year, and sees gold as the last vestige of a fading insurance paradigm that Bitcoin will replace.",
+          "quote": "at the beginning of the year, I said the breakout asset was going to be Bitcoin. I think it looks like it's going to be the resounding inflation hedge asset for the next 50 or 100 years.",
+          "quoteStartMs": 1565271,
+          "topics": [
+            "inflation hedge",
+            "Bitcoin",
+            "macro"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E201-bitcoin-Friedberg-3",
+          "episodeId": "E201",
+          "episodeNumber": 201,
+          "episodeDate": "2024-10-25T22:51:00.000Z",
+          "company": "Bitcoin",
+          "ticker": "IBIT",
+          "isPublic": true,
+          "host": "Friedberg",
+          "stance": "bull",
+          "conviction": "high",
+          "callType": "explicit_long",
+          "excludeReason": null,
+          "scoreNote": "First-person explicit long position stated in same sentence as gold and commodities.",
+          "sectorProxy": null,
+          "summary": "Friedberg says he is long Bitcoin as part of his inflation-hedge basket alongside gold and commodities.",
+          "quote": "I'm long gold. I'm long Bitcoin. I think commodities are so ridiculously under-owned. So I'm long commodities.",
+          "quoteStartMs": 856000,
+          "topics": [
+            "inflation hedge",
+            "macro",
+            "Bitcoin"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E181-bitcoin-Chamath-0",
+          "episodeId": "E181",
+          "episodeNumber": 181,
+          "episodeDate": "2024-05-31T21:55:00.000Z",
+          "company": "Bitcoin",
+          "ticker": "IBIT",
+          "isPublic": true,
+          "host": "Chamath",
+          "stance": "bull",
+          "conviction": "high",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": "Not scored: Chamath makes an explicit bull claim on Bitcoin price appreciation post-halving with ETF tailwinds and dollar debasement, but the current quote is truncated mid-sentence. A better verbatim excerpt from Chamath's own lines captures the directional claim more cleanly. However, the callType must be checked: the quote needs to carry his own transaction/selection language to be explicit_long. Reviewing the transcript, Chamath says this is 'not financial advice' and 'just data/guesses' — he never says 'I'm long' or 'I'd buy' in the published quote or nearby. He did say earlier 'I remember I called my family office. I'm like, buy me a million of these things' — but that was a historical anecdote about 2010, not a current position. The analysis/halving data presentation is a view, not an explicit_long. Demote to view.",
+          "sectorProxy": null,
+          "summary": "Chamath argues that post-halving historical price cycles, combined with the new Bitcoin ETFs enabling mainstream adoption, point to significant price appreciation; he sees Bitcoin increasingly serving as a hard-asset reserve currency for countries moving to dual-currency systems amid dollar debasement.",
+          "quote": "18 months after the first halving, the Bitcoin price returned 45x. After the second halving, it returned almost 28x. And after this third halving, it returned almost an 8x, which is really incredible returns in such a short period of time.",
+          "quoteStartMs": 3356204,
+          "topics": [
+            "Bitcoin",
+            "halving cycle",
+            "ETF adoption",
+            "dollar debasement"
+          ],
+          "attributionConfidence": "high"
+        }
+      ],
+      "synthesis": "The hosts are broadly bullish on Bitcoin across most of the covered period, with Chamath and Friedberg both treating it as a premier inflation hedge and hard-asset alternative to gold, and Sacks — a long-time holder since $120 in 2011 — institutionalizing that view by architecting a U.S. strategic Bitcoin reserve. Chamath and Friedberg agree that Bitcoin benefits from dollar debasement, post-halving price cycles, and ETF-driven mainstream adoption, with Chamath going further to argue Bitcoin will displace gold as the dominant store-of-value paradigm over the next 50–100 years. Sacks broadly aligns on Bitcoin's unique decentralization and \"digital gold\" status but takes a more neutral, structural tone given his policy role. The one notable dissent comes from Chamath himself in a later entry (2026-12-05), where he strikes a medium-conviction bearish note on Bitcoin's long-term security, suggesting that smart money increasingly views a cryptographic break of Bitcoin as a matter of \"when, not if\" — a significant reversal from his earlier high-conviction bullish stance.",
+      "netStance": "mixed",
+      "firstMentioned": "2024-05-31T21:55:00.000Z",
+      "lastMentioned": "2026-12-05T00:24:00.000Z",
+      "mentionCount": 6,
+      "market": {
+        "ticker": "IBIT",
+        "sourceSymbol": "IBIT",
+        "currency": "USD",
+        "asOf": "2026-12-05",
+        "anchorDate": "2024-05-31",
+        "basePrice": 38.55,
+        "latestPrice": 27.55,
+        "returns": {
+          "1m": -0.06614785992217892,
+          "3m": -0.14448767833981843,
+          "6m": 0.41322957198443583,
+          "1y": 0.5398184176394294,
+          "since": -0.285343709468223
+        },
+        "history": [
+          [
+            "2024-05-31",
+            38.55
+          ],
+          [
+            "2024-06-17",
+            37.98
+          ],
+          [
+            "2024-07-03",
+            34.44
+          ],
+          [
+            "2024-07-19",
+            38.4
+          ],
+          [
+            "2024-08-05",
+            30.48
+          ],
+          [
+            "2024-08-20",
+            33.92
+          ],
+          [
+            "2024-09-05",
+            31.85
+          ],
+          [
+            "2024-09-20",
+            35.8
+          ],
+          [
+            "2024-10-07",
+            36.06
+          ],
+          [
+            "2024-10-22",
+            38.41
+          ],
+          [
+            "2024-11-06",
+            43.4
+          ],
+          [
+            "2024-11-21",
+            55.9
+          ],
+          [
+            "2024-12-09",
+            54.73
+          ],
+          [
+            "2024-12-24",
+            56.23
+          ],
+          [
+            "2025-01-13",
+            53.22
+          ],
+          [
+            "2025-01-29",
+            59.34
+          ],
+          [
+            "2025-02-13",
+            54.74
+          ],
+          [
+            "2025-03-03",
+            48.9
+          ],
+          [
+            "2025-03-18",
+            46.81
+          ],
+          [
+            "2025-04-02",
+            49.41
+          ],
+          [
+            "2025-04-17",
+            48.26
+          ],
+          [
+            "2025-05-05",
+            53.63
+          ],
+          [
+            "2025-05-20",
+            60.91
+          ],
+          [
+            "2025-06-05",
+            57.87
+          ],
+          [
+            "2025-06-23",
+            58.67
+          ],
+          [
+            "2025-07-09",
+            63.58
+          ],
+          [
+            "2025-07-24",
+            67.66
+          ],
+          [
+            "2025-08-08",
+            66.13
+          ],
+          [
+            "2025-08-25",
+            62.88
+          ],
+          [
+            "2025-09-10",
+            64.53
+          ],
+          [
+            "2025-09-25",
+            62.1
+          ],
+          [
+            "2025-10-10",
+            66.2
+          ],
+          [
+            "2025-10-27",
+            65.28
+          ],
+          [
+            "2025-11-11",
+            58.35
+          ],
+          [
+            "2025-11-26",
+            51.03
+          ],
+          [
+            "2025-12-12",
+            51.2
+          ],
+          [
+            "2025-12-30",
+            49.83
+          ],
+          [
+            "2026-01-15",
+            54
+          ],
+          [
+            "2026-02-02",
+            44.22
+          ],
+          [
+            "2026-02-18",
+            37.54
+          ],
+          [
+            "2026-03-05",
+            40.39
+          ],
+          [
+            "2026-03-20",
+            39.77
+          ],
+          [
+            "2026-04-07",
+            39.1
+          ],
+          [
+            "2026-04-22",
+            44.75
+          ],
+          [
+            "2026-05-07",
+            45.4
+          ],
+          [
+            "2026-05-22",
+            42.96
+          ],
+          [
+            "2026-06-09",
+            35.14
+          ],
+          [
+            "2026-06-25",
+            33.52
+          ],
+          [
+            "2026-07-13",
+            35.22
+          ],
+          [
+            "2026-07-28",
+            36.14
+          ],
+          [
+            "2026-08-12",
+            35.89
+          ],
+          [
+            "2026-08-27",
+            45.29
+          ],
+          [
+            "2026-09-14",
+            44.74
+          ],
+          [
+            "2026-09-29",
+            47.33
+          ],
+          [
+            "2026-10-14",
+            46.24
+          ],
+          [
+            "2026-10-29",
+            45.71
+          ],
+          [
+            "2026-11-13",
+            38.94
+          ],
+          [
+            "2026-12-01",
+            34.19
+          ],
+          [
+            "2026-12-04",
+            27.55
+          ]
+        ],
+        "source": "yahoo"
+      },
+      "description": "BlackRock's iShares Bitcoin Trust ETF providing investors regulated exposure to Bitcoin's price.",
+      "domain": null
+    },
+    {
+      "slug": "aapl",
+      "company": "Apple",
+      "ticker": "AAPL",
+      "isPublic": true,
+      "theses": [
+        {
+          "id": "E298-aapl-Chamath-6",
+          "episodeId": "E298",
+          "episodeNumber": 298,
+          "episodeDate": "2026-11-20T22:14:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Chamath",
+          "stance": "neutral",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Chamath argues that companies like Apple which lack a full-stack AI strategy and rely on buybacks rather than bold investments signal they don't know what to invest in, making them vulnerable to investor rotation toward companies building AI megacorp infrastructure.",
+          "quote": "I think the market's going to punish you not by saying your stock is not good, but essentially by trading out of your stock to trade into those companies that are willing to take the risk.",
+          "quoteStartMs": 173794,
+          "topics": [
+            "capital allocation",
+            "AI disruption",
+            "buybacks",
+            "competitive moat"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E290-aapl-Chamath-6",
+          "episodeId": "E290",
+          "episodeNumber": 290,
+          "episodeDate": "2026-09-26T02:02:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Chamath",
+          "stance": "bear",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Chamath argues that AI agents like Muse and GrokBot threaten the App Store's 30% revenue share by enabling headless transactions that bypass the app store payment flow, putting significant pressure on that revenue stream.",
+          "quote": "Things like Grokbot and Muse really put the App Store and its 30% rev share on notice. Because all of a sudden, what you do is you force many of these services to exist headlessly, right, where the UI is less important.",
+          "quoteStartMs": 4466000,
+          "topics": [
+            "App Store",
+            "AI agents",
+            "revenue risk",
+            "platform disruption"
+          ],
+          "attributionConfidence": "low"
+        },
+        {
+          "id": "E275-aapl-Jason-5",
+          "episodeId": "E275",
+          "episodeNumber": 275,
+          "episodeDate": "2026-05-29T22:23:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Jason",
+          "stance": "bull",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Jason argues Apple is the dark horse in AI because its principled data-sovereignty stance and powerful M-series hardware (M5, Mac Studio) position it uniquely to run open-source models locally, giving it a key role in intelligence sovereignty.",
+          "quote": "This is why I think Apple is just the dark horse in this entire race. If there is an open-source product that can run on this hardware, the M5s, the 48 gigs, 128 gigs, the new Mac Studio coming out with supposedly a terabyte, that changes t",
+          "quoteStartMs": 2383144,
+          "topics": [
+            "AI",
+            "open source",
+            "data sovereignty",
+            "hardware"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E273-aapl-Friedberg-6",
+          "episodeId": "E273",
+          "episodeNumber": 273,
+          "episodeDate": "2026-05-15T21:21:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Friedberg",
+          "stance": "neutral",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Friedberg argues Apple's massive install base in personal data (mail, calendar, photos) gives it a strong foundation to build a killer personal AI assistant, though it will face formidable competition from Google.",
+          "quote": "Apple obviously has an embedded install piece. How many people are using Apple services for doing all of their mail, for calendaring, for storing their information?... billions. Yeah. So that may end up becoming kind of the way that the",
+          "quoteStartMs": 3214937,
+          "topics": [
+            "AI assistant",
+            "competitive positioning",
+            "personal data"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E273-aapl-Jason-5",
+          "episodeId": "E273",
+          "episodeNumber": 273,
+          "episodeDate": "2026-05-15T21:21:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Jason",
+          "stance": "bull",
+          "conviction": "medium",
+          "callType": "selection",
+          "excludeReason": null,
+          "scoreNote": "Named as explicit pick ('my choice for the next year') in context of AI positioning discussion.",
+          "sectorProxy": null,
+          "summary": "Jason argues Apple has the clearest path to becoming a top AI player via local models on its extraordinary hardware, and names it as his pick for the next year.",
+          "quote": "Apple has the clearest path to becoming, you know, a top 2 or 3 player in AI simply by buying something like Perplexity or Mistral or, or, or some AI lab. And then using their hardware footprint, which is extraordinary… I think Apple's my c",
+          "quoteStartMs": 3259120,
+          "topics": [
+            "AI hardware",
+            "local models",
+            "valuation",
+            "M&A"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E272-aapl-Chamath-8",
+          "episodeId": "E272",
+          "episodeNumber": 272,
+          "episodeDate": "2026-05-08T22:16:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Chamath",
+          "stance": "neutral",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Chamath disagrees with Jason's 'penalty' framing — he believes Apple, Google, Meta, and Amazon are all fairly valued at current levels; it is Elon's companies that receive a premium for innovation, not that the others are discounted.",
+          "quote": "There is no world in which Google and Meta and Apple and Amazon could be viewed as being penalized in valuation. There is very clearly a world where Elon gets a massive premium because he's innovating.",
+          "quoteStartMs": 1585220,
+          "topics": [
+            "valuation",
+            "innovation premium"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E272-aapl-Jason-7",
+          "episodeId": "E272",
+          "episodeNumber": 272,
+          "episodeDate": "2026-05-08T22:16:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Jason",
+          "stance": "bear",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Jason argues Apple is being penalized in its valuation because it has stopped innovating — shutting down AI and self-driving initiatives — and lacks a visionary like Elon or Steve Jobs to drive a future product pipeline.",
+          "quote": "If you look at their track record, and I think this is why we had a change there, is they have not done anything innovative. And in fact, the things they were doing that were innovating in AI or self-driving cars, they shut down They won't",
+          "quoteStartMs": 1552820,
+          "topics": [
+            "valuation",
+            "innovation",
+            "competitive position"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E270-aapl-Chamath-8",
+          "episodeId": "E270",
+          "episodeNumber": 270,
+          "episodeDate": "2026-04-24T21:20:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Chamath",
+          "stance": "mixed",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Chamath praises Tim Cook's stewardship — massive buybacks, silicon transition, capital efficiency — but warns that Apple's dependence on high per-unit iPhone pricing is at risk as AI opens a heterogeneous device world that erodes its moat.",
+          "quote": "the problem is if you get too addicted to a single thing that has an incredibly juicy profit margin and great stickiness and the ability to raise price, It's a hard drug to get off of. I think really what John Ternus has to do is figure out",
+          "quoteStartMs": 3374230,
+          "topics": [
+            "AI disruption",
+            "moat",
+            "valuation",
+            "hardware"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E238-aapl-Friedberg-3",
+          "episodeId": "E238",
+          "episodeNumber": 238,
+          "episodeDate": "2025-08-09T15:40:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Friedberg",
+          "stance": "neutral",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Friedberg pushes back on Apple bear thesis, arguing rumors of Apple's decline are perennial and have always proven wrong, citing the iPad's initially mocked reception that became a massive success, and urges against counting them out.",
+          "quote": "Rumors of Apple's demise are 30 years old, okay? This is every year the same story. Lack of innovation, copycatting... I would not count Apple out. There's a system there that's built unlike any other in corporate history.",
+          "quoteStartMs": 5770000,
+          "topics": [
+            "innovation",
+            "product cycles",
+            "long-term resilience"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E238-aapl-Guest-2",
+          "episodeId": "E238",
+          "episodeNumber": 238,
+          "episodeDate": "2025-08-09T15:40:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Guest",
+          "stance": "bear",
+          "conviction": "high",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Gavin Baker is sharply critical of Apple's AI strategy, arguing the company has squandered capital on buybacks instead of investing in AI capabilities, resulting in terrible AI products and a baffling lack of execution that makes it appear they are 'trying to lose.'",
+          "quote": "I'm just shocked at their inaction and ineptitude in AI, how bad the products are from a user perspective. I mean, they're, they're terrible... it almost feels like they're trying to lose.",
+          "quoteStartMs": 5628000,
+          "topics": [
+            "AI",
+            "capital allocation",
+            "buybacks",
+            "product execution"
+          ],
+          "attributionConfidence": "high",
+          "guestName": "Gavin Baker"
+        },
+        {
+          "id": "E235-aapl-Guest-7",
+          "episodeId": "E235",
+          "episodeNumber": 235,
+          "episodeDate": "2025-07-11T21:28:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Guest",
+          "stance": "neutral",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Travis (Guest/Kalanick) acknowledges Apple's AI performance has been 'absolutely miserable' but notes that vertical integration keeps the company worth trillions despite missing the most important technology breakthrough in 70 years.",
+          "quote": "Despite missing the AI wave, still a pretty good company from any empirical standpoint. I mean, like, the performance is absolutely miserable on the most important technology breakthrough of the last 70 years, but the company's still alive",
+          "quoteStartMs": 2693711,
+          "topics": [
+            "vertical integration",
+            "AI miss",
+            "valuation"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E232-aapl-Guest-11",
+          "episodeId": "E232",
+          "episodeNumber": 232,
+          "episodeDate": "2025-06-21T02:53:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Guest",
+          "stance": "mixed",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Thomas LaFont sees Apple in a structurally weakened AI position — it no longer controls silicon or foundation models as it did in mobile — but argues it's too early to count them out given their $3T market cap, user monopoly, and the possibility of a bold acquisition like OpenAI.",
+          "quote": "they're the opposite, right? They don't control... the silicon, they don't control the underlying models. Um, and so now they're back to maybe... the PC makers who didn't control the OS... I think it's way too early to count them out.",
+          "quoteStartMs": 2766000,
+          "topics": [
+            "AI strategy",
+            "competitive position",
+            "M&A"
+          ],
+          "attributionConfidence": "high",
+          "guestName": "Thomas Laffont"
+        },
+        {
+          "id": "E232-aapl-Chamath-10",
+          "episodeId": "E232",
+          "episodeNumber": 232,
+          "episodeDate": "2025-06-21T02:53:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Chamath",
+          "stance": "bear",
+          "conviction": "high",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Chamath argues Apple is transitioning into a cash cow with no viable path to AI leadership — it can't attract top AI talent, its revenue growth is stalling, and its culture of optimizing for incremental hardware revenue prevents the bold innovation needed to compete in the AI era.",
+          "quote": "I don't think they have any chance of anything. Okay.",
+          "quoteStartMs": 3086700,
+          "topics": [
+            "AI strategy",
+            "talent",
+            "innovation",
+            "competitive position"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E209-aapl-Jason-20",
+          "episodeId": "E209",
+          "episodeNumber": 209,
+          "episodeDate": "2025-01-04T00:23:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Jason",
+          "stance": "neutral",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Jason argues Apple Intelligence is a failure — worse than competitors — and that Apple is losing ground to Google's Gemini AI, undermining its AI narrative.",
+          "quote": "Apple Intelligence is even worse than Copilot, which is saying something... Apple gets it wrong every fucking time. It's a piece of garbage. It's a disgrace.",
+          "quoteStartMs": 3454000,
+          "topics": [
+            "Apple Intelligence",
+            "AI competition",
+            "product failure"
+          ],
+          "attributionConfidence": "low"
+        },
+        {
+          "id": "E207-aapl-Chamath-2",
+          "episodeId": "E207",
+          "episodeNumber": 207,
+          "episodeDate": "2024-12-13T16:58:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Chamath",
+          "stance": "neutral",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Chamath argues Apple's iOS 18 has core structural issues making the iPhone 10–30% less usable, reflecting a failure in basic user acceptance testing that points to a meaningful deterioration in product quality.",
+          "quote": "It's literally not just photos. It's like the phone doesn't work. So there are just core structural issues with this operating system now that makes the iPhone maybe 10 to 30% less usable. And that's really frustrating.",
+          "quoteStartMs": 3040542,
+          "topics": [
+            "product quality",
+            "iOS",
+            "software execution"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E207-aapl-Guest-1",
+          "episodeId": "E207",
+          "episodeNumber": 207,
+          "episodeDate": "2024-12-13T16:58:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Guest",
+          "stance": "mixed",
+          "conviction": "high",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Keith Rabois is bullish on Apple's long-term competitive position due to its unmatched vertical integration of hardware and software, but warns the company is showing a cultural decay function — losing taste without data scaffolding as a backstop — that could eventually allow a competitor to find an angle to displace it, particularly on the AI battleground.",
+          "quote": "Apple has a lot of competitive advantages that they've been actually leveraging for about 15 years now... now you're seeing some of the manifestations though of a competitive strategy that gives you incredible advantages is you get very",
+          "quoteStartMs": 2877000,
+          "topics": [
+            "vertical integration",
+            "competitive moat",
+            "AI",
+            "product quality"
+          ],
+          "attributionConfidence": "high",
+          "guestName": "Keith Rabois"
+        },
+        {
+          "id": "E201-aapl-Friedberg-10",
+          "episodeId": "E201",
+          "episodeNumber": 201,
+          "episodeDate": "2024-10-25T22:51:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Friedberg",
+          "stance": "bear",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Friedberg argues Apple, like Starbucks, has hit a revenue maximization ceiling — most recognized brand on earth, Vision Pro failed, limited pricing upside — so multiple compression lies ahead as growth stalls.",
+          "quote": "What happens when a company gets to this level of maturity, much like has happened with Apple, is the multiples compress.",
+          "quoteStartMs": 5392752,
+          "topics": [
+            "valuation",
+            "multiple compression",
+            "growth ceiling",
+            "maturity"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E201-aapl-Chamath-9",
+          "episodeId": "E201",
+          "episodeNumber": 201,
+          "episodeDate": "2024-10-25T22:51:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Chamath",
+          "stance": "mixed",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Chamath sees Apple as still able to run its free-cash-flow-and-buyback playbook for another decade without GLP-1-style competitive disruption, but personally criticizes iOS 18's sloppy product quality as evidence of complacency, suggesting diminishing care from a company making too much money to bother.",
+          "quote": "Apple can still be at the point that you described earlier, which is let me just maximize free cash flow generation, which is what they do. And then let me allocate that back to shareholders via buybacks, which is also what they do. So they",
+          "quoteStartMs": 5414319,
+          "topics": [
+            "free cash flow",
+            "buybacks",
+            "product quality",
+            "maturity"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E194-aapl-Sacks-3",
+          "episodeId": "E194",
+          "episodeNumber": 194,
+          "episodeDate": "2024-08-30T15:04:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Sacks",
+          "stance": "neutral",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Sacks argues Apple's App Store practices—mandatory routing, no sideloading, and a 30% take rate—are anti-competitive and should be cracked down on by regulators, posing a risk to Apple's high-margin services business.",
+          "quote": "Apple, really good example, because they drive everything through the App Store. You're not allowed to do sideloading. They want to take, what is it, 30% piece of any sales.",
+          "quoteStartMs": 2270982,
+          "topics": [
+            "antitrust",
+            "App Store",
+            "regulation",
+            "services revenue"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E194-aapl-Guest-2",
+          "episodeId": "E194",
+          "episodeNumber": 194,
+          "episodeDate": "2024-08-30T15:04:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Guest",
+          "stance": "neutral",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Reid Hoffman identifies Apple's App Store as the prime antitrust target among big tech, arguing that mandatory use of the App Store and its payment mechanism quells startup innovation and represents anti-competitive behavior that regulators should address, creating a meaningful legal/regulatory risk to Apple's high-margin services revenue.",
+          "quote": "the prime candidate is likely to be, and I'm speaking as an individual and as a venture capitalist here, is Apple with the App Store, right?… You have to use App Store. You have to use the payment mechanism… that quells a ton of startup inn",
+          "quoteStartMs": null,
+          "topics": [
+            "antitrust",
+            "App Store",
+            "regulation",
+            "services revenue"
+          ],
+          "attributionConfidence": "high",
+          "guestName": "Reid Hoffman"
+        },
+        {
+          "id": "E191-aapl-Friedberg-1",
+          "episodeId": "E191",
+          "episodeNumber": 191,
+          "episodeDate": "2024-08-09T20:20:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Friedberg",
+          "stance": "bear",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Friedberg argues Apple faces deep regulatory risks — loss of Google's $20B TAC payment, China manufacturing/sales exposure, App Store fee scrutiny — because unlike Berkshire's other holdings it is not yet a regulated monopoly, making the transition to regulated status financially painful.",
+          "quote": "Apple is facing very deep and severe financial impact from the regulatory authorities that are overseeing the business. So if you look at the Google antitrust, right, we're going to get into the Google deal in a sec. Yeah, there's a real re",
+          "quoteStartMs": 2978820,
+          "topics": [
+            "regulation",
+            "antitrust",
+            "App Store",
+            "China risk"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E191-aapl-Chamath-0",
+          "episodeId": "E191",
+          "episodeNumber": 191,
+          "episodeDate": "2024-08-09T20:20:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Chamath",
+          "stance": "bear",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Chamath argues Apple is 'a little bit wayward' as an unregulated monopoly/duopoly that doesn't know what to do with its position, and warns holders to sensitize valuation for the potential loss of Google's $20B annual TAC payment if the antitrust ruling stands — a hit worth up to half a trillion to a trillion dollars.",
+          "quote": "Apple is sort of a little bit wayward. It is a company with an effective and unregulated monopoly or duopoly that doesn't really know what to do.",
+          "quoteStartMs": 3237958,
+          "topics": [
+            "antitrust",
+            "valuation",
+            "regulation",
+            "Google TAC"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E187-aapl-Sacks-3",
+          "episodeId": "E187",
+          "episodeNumber": 187,
+          "episodeDate": "2024-07-12T05:09:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Sacks",
+          "stance": "bull",
+          "conviction": "high",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Sacks believes iPhone 16 with LLM-powered Siri will trigger a major upgrade cycle, driving a significant revenue catalyst for Apple — contingent on Apple using its own on-device LLM rather than routing data to a third party.",
+          "quote": "when Apple comes out with iPhone 16, you know, with LLM-powered Siri, assuming they do a decent job with that. I, it's gonna lead to a huge upgrade cycle. I mean, I'm still on an iPhone 13 because I haven't seen a reason to upgrade. I will",
+          "quoteStartMs": 2124008,
+          "topics": [
+            "AI",
+            "iPhone upgrade cycle",
+            "product catalyst",
+            "revenue"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E183-aapl-Sacks-3",
+          "episodeId": "E183",
+          "episodeNumber": 183,
+          "episodeDate": "2024-06-14T21:58:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Sacks",
+          "stance": "mixed",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Sacks acknowledges the market liked Apple's AI announcement and that Apple did exactly what he recommended — reinventing Siri as an LLM agent — but raises serious concerns about the privacy and competitive implications of opening the OS to OpenAI, which could undermine Apple's walled-garden advantage.",
+          "quote": "Apple did exactly what I said they should do last week, which was to reinvent Siri as an LLM with the ability, with the capability to reach into apps as an agent and take actions on the user's behalf. That's what they effectively announced.",
+          "quoteStartMs": 2839936,
+          "topics": [
+            "AI",
+            "Apple Intelligence",
+            "OpenAI partnership",
+            "privacy",
+            "competitive moat"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E183-aapl-Jason-2",
+          "episodeId": "E183",
+          "episodeNumber": 183,
+          "episodeDate": "2024-06-14T21:58:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Jason",
+          "stance": "bull",
+          "conviction": "high",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Jason argues Apple's AI announcement, especially the AI-powered Siri with app-layer agent capabilities and the ChatGPT integration, positions Apple to win the AI consumer market and drive a new device upgrade cycle.",
+          "quote": "I think this means that Apple is going to win the AI consumer. There is a deal with ChatGPT that I'll get your feedback on, gentlemen, in a moment.",
+          "quoteStartMs": 2515950,
+          "topics": [
+            "AI",
+            "Apple Intelligence",
+            "Siri",
+            "upgrade cycle"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E182-aapl-Sacks-4",
+          "episodeId": "E182",
+          "episodeNumber": 182,
+          "episodeDate": "2024-06-07T19:02:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Sacks",
+          "stance": "neutral",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Sacks is positive on the Apple-OpenAI Siri integration, arguing that combining ChatGPT-4o's language capabilities with iPhone's native speed and app API access could make Siri genuinely useful as an agent for the first time.",
+          "quote": "If you give it the power of the best OpenAI model and then the speed of running it natively on the iPhone... and then you give it access to the internal APIs you're using to control apps. That could be really powerful because now Siri",
+          "quoteStartMs": 3867000,
+          "topics": [
+            "AI integration",
+            "Siri",
+            "product strategy"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E182-aapl-Chamath-3",
+          "episodeId": "E182",
+          "episodeNumber": 182,
+          "episodeDate": "2024-06-07T19:02:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Chamath",
+          "stance": "bear",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Chamath is skeptical that the Apple-OpenAI iPhone integration will reinvigorate the iPhone upgrade cycle, arguing the right AI form factor hasn't been discovered yet and expensive iPhones aren't the answer.",
+          "quote": "The idea that Apple with this $1,000 device is all of a sudden going to figure out that this is why you're gonna upgrade, I think is pretty speculative. And I think they're going to be disappointed.",
+          "quoteStartMs": 4023052,
+          "topics": [
+            "AI integration",
+            "iPhone",
+            "product strategy",
+            "upgrade cycle"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E178-aapl-Chamath-2",
+          "episodeId": "E178",
+          "episodeNumber": 178,
+          "episodeDate": "2024-05-10T19:47:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Chamath",
+          "stance": "bear",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Chamath argues Apple has too much cash with no ideas, lacks the M&A muscle to deploy it, and missed category-defining opportunities like the car — pointing to Buffett quietly selling $20B of shares as a telling signal.",
+          "quote": "It's an incredible business that has so much money with nothing to do. They're probably just going to buy back the stock. Just a total waste.",
+          "quoteStartMs": 4919000,
+          "topics": [
+            "capital allocation",
+            "innovation",
+            "M&A",
+            "Buffett"
+          ],
+          "attributionConfidence": "high"
+        },
+        {
+          "id": "E178-aapl-Sacks-1",
+          "episodeId": "E178",
+          "episodeNumber": 178,
+          "episodeDate": "2024-05-10T19:47:00.000Z",
+          "company": "Apple",
+          "ticker": "AAPL",
+          "isPublic": true,
+          "host": "Sacks",
+          "stance": "bear",
+          "conviction": "medium",
+          "callType": "view",
+          "excludeReason": null,
+          "scoreNote": null,
+          "sectorProxy": null,
+          "summary": "Sacks argues Apple has run out of in-house innovation — exemplified by the iPad merely getting thinner — and with an inability to execute meaningful M&A, its growth options are structurally limited.",
+          "quote": "Well, if you're running out of in-house innovation and you can't do M&A, then your options are kind of limited. I mean, I do think that the fact that the big news out of Apple is the iPad's getting thinner does represent kind of the end of",
+          "quoteStartMs": 4999270,
+          "topics": [
+            "innovation",
+            "M&A",
+            "product cycle",
+            "valuation"
+          ],
+          "attributionConfidence": "high"
+        }
+      ],
+      "synthesis": "The hosts are broadly skeptical of Apple's long-term competitive positioning, with the central concern being its failure to establish AI leadership despite enormous cash reserves and an unmatched hardware and user-base advantage. Chamath and Friedberg are the most consistently bearish, citing stalling revenue growth, the looming loss of Google's ~$20B TAC payment, deteriorating product quality in iOS 18, and a capital-allocation strategy of buybacks that signals a lack of strategic vision rather than bold investment in AI. Sacks evolved from bearish (innovation exhaustion, M&A limitations) to cautiously bullish around the iPhone 16 upgrade cycle thesis tied to LLM-powered Siri, while also flagging antitrust risk to the App Store's high-margin services revenue — a concern shared by Friedberg and guest Reid Hoffman. Jason is the most consistently optimistic, arguing Apple's hardware footprint, data sovereignty stance, and potential AI acquisitions (e.g., Perplexity or Mistral) give it a credible path to becoming a top-tier AI player, a view guests Thomas LaFont and Friedberg partially echo by cautioning against counting Apple out given its install base and vertical integration — though guests Gavin Baker and Travis Kalanick sharply criticized Apple's AI execution as among the worst of any major tech company.",
+      "netStance": "bull",
+      "firstMentioned": "2024-05-10T19:47:00.000Z",
+      "lastMentioned": "2026-11-20T22:14:00.000Z",
+      "mentionCount": 29,
+      "market": {
+        "ticker": "AAPL",
+        "sourceSymbol": "AAPL",
+        "currency": "USD",
+        "asOf": "2026-12-05",
+        "anchorDate": "2024-05-10",
+        "basePrice": 183.05,
+        "latestPrice": 345.87,
+        "returns": {
+          "1m": 0.055012291723572755,
+          "3m": 0.18836383501775464,
+          "6m": 0.22496585632340876,
+          "1y": 0.1515432941819174,
+          "since": 0.8894837476099425
+        },
+        "history": [
+          [
+            "2024-05-10",
+            183.05
+          ],
+          [
+            "2024-05-28",
+            189.99
+          ],
+          [
+            "2024-06-12",
+            213.07
+          ],
+          [
+            "2024-06-28",
+            210.62
+          ],
+          [
+            "2024-07-16",
+            234.82
+          ],
+          [
+            "2024-07-31",
+            222.08
+          ],
+          [
+            "2024-08-15",
+            224.72
+          ],
+          [
+            "2024-08-30",
+            229
+          ],
+          [
+            "2024-09-17",
+            216.79
+          ],
+          [
+            "2024-10-02",
+            226.78
+          ],
+          [
+            "2024-10-17",
+            232.15
+          ],
+          [
+            "2024-11-01",
+            222.91
+          ],
+          [
+            "2024-11-18",
+            228.02
+          ],
+          [
+            "2024-12-04",
+            243.01
+          ],
+          [
+            "2024-12-19",
+            249.79
+          ],
+          [
+            "2025-01-07",
+            242.21
+          ],
+          [
+            "2025-01-24",
+            222.78
+          ],
+          [
+            "2025-02-10",
+            227.65
+          ],
+          [
+            "2025-02-26",
+            240.36
+          ],
+          [
+            "2025-03-13",
+            209.68
+          ],
+          [
+            "2025-03-28",
+            217.9
+          ],
+          [
+            "2025-04-14",
+            202.52
+          ],
+          [
+            "2025-04-30",
+            212.5
+          ],
+          [
+            "2025-05-15",
+            211.45
+          ],
+          [
+            "2025-06-02",
+            201.7
+          ],
+          [
+            "2025-06-17",
+            195.64
+          ],
+          [
+            "2025-07-03",
+            213.55
+          ],
+          [
+            "2025-07-21",
+            212.48
+          ],
+          [
+            "2025-08-05",
+            202.92
+          ],
+          [
+            "2025-08-20",
+            226.01
+          ],
+          [
+            "2025-09-05",
+            239.69
+          ],
+          [
+            "2025-09-22",
+            256.08
+          ],
+          [
+            "2025-10-07",
+            256.48
+          ],
+          [
+            "2025-10-22",
+            258.45
+          ],
+          [
+            "2025-11-06",
+            269.77
+          ],
+          [
+            "2025-11-21",
+            271.49
+          ],
+          [
+            "2025-12-09",
+            277.18
+          ],
+          [
+            "2025-12-24",
+            273.81
+          ],
+          [
+            "2026-01-12",
+            260.25
+          ],
+          [
+            "2026-01-28",
+            256.44
+          ],
+          [
+            "2026-02-12",
+            261.73
+          ],
+          [
+            "2026-03-02",
+            264.72
+          ],
+          [
+            "2026-03-17",
+            254.23
+          ],
+          [
+            "2026-04-01",
+            255.63
+          ],
+          [
+            "2026-04-17",
+            270.23
+          ],
+          [
+            "2026-05-04",
+            276.83
+          ],
+          [
+            "2026-05-19",
+            298.97
+          ],
+          [
+            "2026-06-04",
+            311.23
+          ],
+          [
+            "2026-06-22",
+            297.01
+          ],
+          [
+            "2026-07-08",
+            313.39
+          ],
+          [
+            "2026-07-23",
+            321.66
+          ],
+          [
+            "2026-08-07",
+            313.33
+          ],
+          [
+            "2026-08-24",
+            310.34
+          ],
+          [
+            "2026-09-09",
+            315.34
+          ],
+          [
+            "2026-09-24",
+            335.92
+          ],
+          [
+            "2026-10-09",
+            336.64
+          ],
+          [
+            "2026-10-26",
+            343.91
+          ],
+          [
+            "2026-11-10",
+            348.51
+          ],
+          [
+            "2026-11-25",
+            355.58
+          ],
+          [
+            "2026-12-04",
+            345.87
+          ]
+        ],
+        "source": "yahoo"
+      },
+      "description": "Designs and sells consumer electronics, software, and services including iPhone, Mac, and App Store.",
+      "domain": "apple.com"
     },
     {
       "slug": "panw",
@@ -30211,404 +30686,6 @@
       "domain": "nianticlabs.com"
     },
     {
-      "slug": "ibit",
-      "company": "Bitcoin",
-      "ticker": "IBIT",
-      "isPublic": true,
-      "theses": [
-        {
-          "id": "E218-btc-usd-Sacks-5",
-          "episodeId": "E218",
-          "episodeNumber": 218,
-          "episodeDate": "2025-03-08T00:58:00.000Z",
-          "company": "Bitcoin",
-          "ticker": "IBIT",
-          "isPublic": true,
-          "host": "Sacks",
-          "stance": "neutral",
-          "conviction": "high",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": "Not scored: The quote describes Bitcoin's properties and Sacks' historical purchase at $120, but Sacks' role here is as a policy architect explaining the reserve structure, not making a personal portfolio call. His crypto positions were divested before day one of the administration. The 'explicit_long' label is not supported — the quote does not contain Sacks' own current transaction or selection language naming Bitcoin as his trade. The historical purchase anecdote is context, not a current actionable call.",
-          "sectorProxy": null,
-          "summary": "Sacks has been long Bitcoin since 2011 (~$120), views it as uniquely decentralized, secure, and widely accepted as digital gold, and now as White House crypto czar is architecting a strategic Bitcoin reserve that prohibits the government from selling it.",
-          "quote": "Bitcoin's the original cryptocurrency… It's the only one that doesn't have an issuer. It's very decentralized… I remember back in 2011, I think it's the first time I bought a Bitcoin. I think it was at $120. Now it's at $90,000.",
-          "quoteStartMs": 6037368,
-          "topics": [
-            "Bitcoin",
-            "crypto reserve",
-            "store of value",
-            "digital gold"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E204-bitcoin-Chamath-0",
-          "episodeId": "E204",
-          "episodeNumber": 204,
-          "episodeDate": "2024-11-16T16:55:00.000Z",
-          "company": "Bitcoin",
-          "ticker": "IBIT",
-          "isPublic": true,
-          "host": "Chamath",
-          "stance": "bull",
-          "conviction": "high",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": null,
-          "sectorProxy": null,
-          "summary": "Chamath views Bitcoin as the top risk-asset trade he called at the start of the year, treating it currently as a dollar-correlated gold proxy rather than an independent store of value, while believing it will eventually become a non-speculative store of value within his lifetime.",
-          "quote": "what did I say at the beginning of the year was going to be the biggest risk asset winning trade? Yeah, it's great. Bitcoin's great.",
-          "quoteStartMs": 841599,
-          "topics": [
-            "Bitcoin",
-            "risk assets",
-            "store of value",
-            "macro"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E201-bitcoin-Chamath-5",
-          "episodeId": "E201",
-          "episodeNumber": 201,
-          "episodeDate": "2024-10-25T22:51:00.000Z",
-          "company": "Bitcoin",
-          "ticker": "IBIT",
-          "isPublic": true,
-          "host": "Chamath",
-          "stance": "bull",
-          "conviction": "high",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": "Not scored: Chamath's quote is verbatim and carries an explicit bull economic claim — Bitcoin will be the 'resounding inflation hedge asset for the next 50 or 100 years' — but this is forward analytical commentary, not a stated current position or named pick answering a positioning prompt. Should be callType=view.",
-          "sectorProxy": null,
-          "summary": "Chamath argues Bitcoin is the 'resounding inflation hedge asset for the next 50 or 100 years,' having called it as the breakout asset at the start of the year, and sees gold as the last vestige of a fading insurance paradigm that Bitcoin will replace.",
-          "quote": "at the beginning of the year, I said the breakout asset was going to be Bitcoin. I think it looks like it's going to be the resounding inflation hedge asset for the next 50 or 100 years.",
-          "quoteStartMs": 1565271,
-          "topics": [
-            "inflation hedge",
-            "Bitcoin",
-            "macro"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E201-bitcoin-Friedberg-3",
-          "episodeId": "E201",
-          "episodeNumber": 201,
-          "episodeDate": "2024-10-25T22:51:00.000Z",
-          "company": "Bitcoin",
-          "ticker": "IBIT",
-          "isPublic": true,
-          "host": "Friedberg",
-          "stance": "bull",
-          "conviction": "high",
-          "callType": "explicit_long",
-          "excludeReason": null,
-          "scoreNote": "First-person explicit long position stated in same sentence as gold and commodities.",
-          "sectorProxy": null,
-          "summary": "Friedberg says he is long Bitcoin as part of his inflation-hedge basket alongside gold and commodities.",
-          "quote": "I'm long gold. I'm long Bitcoin. I think commodities are so ridiculously under-owned. So I'm long commodities.",
-          "quoteStartMs": 856000,
-          "topics": [
-            "inflation hedge",
-            "macro",
-            "Bitcoin"
-          ],
-          "attributionConfidence": "high"
-        },
-        {
-          "id": "E181-bitcoin-Chamath-0",
-          "episodeId": "E181",
-          "episodeNumber": 181,
-          "episodeDate": "2024-05-31T21:55:00.000Z",
-          "company": "Bitcoin",
-          "ticker": "IBIT",
-          "isPublic": true,
-          "host": "Chamath",
-          "stance": "bull",
-          "conviction": "high",
-          "callType": "view",
-          "excludeReason": null,
-          "scoreNote": "Not scored: Chamath makes an explicit bull claim on Bitcoin price appreciation post-halving with ETF tailwinds and dollar debasement, but the current quote is truncated mid-sentence. A better verbatim excerpt from Chamath's own lines captures the directional claim more cleanly. However, the callType must be checked: the quote needs to carry his own transaction/selection language to be explicit_long. Reviewing the transcript, Chamath says this is 'not financial advice' and 'just data/guesses' — he never says 'I'm long' or 'I'd buy' in the published quote or nearby. He did say earlier 'I remember I called my family office. I'm like, buy me a million of these things' — but that was a historical anecdote about 2010, not a current position. The analysis/halving data presentation is a view, not an explicit_long. Demote to view.",
-          "sectorProxy": null,
-          "summary": "Chamath argues that post-halving historical price cycles, combined with the new Bitcoin ETFs enabling mainstream adoption, point to significant price appreciation; he sees Bitcoin increasingly serving as a hard-asset reserve currency for countries moving to dual-currency systems amid dollar debasement.",
-          "quote": "18 months after the first halving, the Bitcoin price returned 45x. After the second halving, it returned almost 28x. And after this third halving, it returned almost an 8x, which is really incredible returns in such a short period of time.",
-          "quoteStartMs": 3356204,
-          "topics": [
-            "Bitcoin",
-            "halving cycle",
-            "ETF adoption",
-            "dollar debasement"
-          ],
-          "attributionConfidence": "high"
-        }
-      ],
-      "synthesis": "All four hosts are bullish on Bitcoin, with Chamath, Friedberg, and Sacks each expressing high conviction across multiple points in time. The dominant shared thesis is that Bitcoin is the premier inflation hedge, with Chamath going furthest in arguing it will displace gold and serve as a hard-asset reserve currency over the next 50–100 years amid dollar debasement, while Friedberg holds it more pragmatically as part of a broader inflation-hedge basket alongside gold and commodities. Sacks, speaking from his role as White House crypto czar, grounds his conviction in Bitcoin's unique decentralization and lack of an issuer, framing it as digital gold and actively architecting a U.S. strategic reserve that bars the government from selling it. There is no meaningful disagreement among the hosts, though Chamath adds a nuance in his November 2024 entry — acknowledging that Bitcoin currently trades as a dollar-correlated gold proxy rather than a fully independent store of value, while expecting that to change over time.",
-      "netStance": "bull",
-      "firstMentioned": "2024-05-31T21:55:00.000Z",
-      "lastMentioned": "2025-03-08T00:58:00.000Z",
-      "mentionCount": 5,
-      "market": {
-        "ticker": "IBIT",
-        "sourceSymbol": "IBIT",
-        "currency": "USD",
-        "asOf": "2026-12-05",
-        "anchorDate": "2024-05-31",
-        "basePrice": 38.55,
-        "latestPrice": 27.55,
-        "returns": {
-          "1m": -0.06614785992217892,
-          "3m": -0.14448767833981843,
-          "6m": 0.41322957198443583,
-          "1y": 0.5398184176394294,
-          "since": -0.285343709468223
-        },
-        "history": [
-          [
-            "2024-05-31",
-            38.55
-          ],
-          [
-            "2024-06-17",
-            37.98
-          ],
-          [
-            "2024-07-03",
-            34.44
-          ],
-          [
-            "2024-07-19",
-            38.4
-          ],
-          [
-            "2024-08-05",
-            30.48
-          ],
-          [
-            "2024-08-20",
-            33.92
-          ],
-          [
-            "2024-09-05",
-            31.85
-          ],
-          [
-            "2024-09-20",
-            35.8
-          ],
-          [
-            "2024-10-07",
-            36.06
-          ],
-          [
-            "2024-10-22",
-            38.41
-          ],
-          [
-            "2024-11-06",
-            43.4
-          ],
-          [
-            "2024-11-21",
-            55.9
-          ],
-          [
-            "2024-12-09",
-            54.73
-          ],
-          [
-            "2024-12-24",
-            56.23
-          ],
-          [
-            "2025-01-13",
-            53.22
-          ],
-          [
-            "2025-01-29",
-            59.34
-          ],
-          [
-            "2025-02-13",
-            54.74
-          ],
-          [
-            "2025-03-03",
-            48.9
-          ],
-          [
-            "2025-03-18",
-            46.81
-          ],
-          [
-            "2025-04-02",
-            49.41
-          ],
-          [
-            "2025-04-17",
-            48.26
-          ],
-          [
-            "2025-05-05",
-            53.63
-          ],
-          [
-            "2025-05-20",
-            60.91
-          ],
-          [
-            "2025-06-05",
-            57.87
-          ],
-          [
-            "2025-06-23",
-            58.67
-          ],
-          [
-            "2025-07-09",
-            63.58
-          ],
-          [
-            "2025-07-24",
-            67.66
-          ],
-          [
-            "2025-08-08",
-            66.13
-          ],
-          [
-            "2025-08-25",
-            62.88
-          ],
-          [
-            "2025-09-10",
-            64.53
-          ],
-          [
-            "2025-09-25",
-            62.1
-          ],
-          [
-            "2025-10-10",
-            66.2
-          ],
-          [
-            "2025-10-27",
-            65.28
-          ],
-          [
-            "2025-11-11",
-            58.35
-          ],
-          [
-            "2025-11-26",
-            51.03
-          ],
-          [
-            "2025-12-12",
-            51.2
-          ],
-          [
-            "2025-12-30",
-            49.83
-          ],
-          [
-            "2026-01-15",
-            54
-          ],
-          [
-            "2026-02-02",
-            44.22
-          ],
-          [
-            "2026-02-18",
-            37.54
-          ],
-          [
-            "2026-03-05",
-            40.39
-          ],
-          [
-            "2026-03-20",
-            39.77
-          ],
-          [
-            "2026-04-07",
-            39.1
-          ],
-          [
-            "2026-04-22",
-            44.75
-          ],
-          [
-            "2026-05-07",
-            45.4
-          ],
-          [
-            "2026-05-22",
-            42.96
-          ],
-          [
-            "2026-06-09",
-            35.14
-          ],
-          [
-            "2026-06-25",
-            33.52
-          ],
-          [
-            "2026-07-13",
-            35.22
-          ],
-          [
-            "2026-07-28",
-            36.14
-          ],
-          [
-            "2026-08-12",
-            35.89
-          ],
-          [
-            "2026-08-27",
-            45.29
-          ],
-          [
-            "2026-09-14",
-            44.74
-          ],
-          [
-            "2026-09-29",
-            47.33
-          ],
-          [
-            "2026-10-14",
-            46.24
-          ],
-          [
-            "2026-10-29",
-            45.71
-          ],
-          [
-            "2026-11-13",
-            38.94
-          ],
-          [
-            "2026-12-01",
-            34.19
-          ],
-          [
-            "2026-12-04",
-            27.55
-          ]
-        ],
-        "source": "yahoo"
-      },
-      "description": "BlackRock's iShares Bitcoin Trust ETF providing investors regulated exposure to Bitcoin's price.",
-      "domain": null
-    },
-    {
       "slug": "magnificent-seven-mag-7",
       "company": "Magnificent Seven / Mag 7",
       "ticker": null,
@@ -37851,7 +37928,7 @@
       "domain": null
     }
   ],
-  "episodesProcessed": 120,
+  "episodesProcessed": 121,
   "indexFund": {
     "asOf": "2026-12-05",
     "inceptionDate": "2024-07-26",
@@ -38880,7 +38957,7 @@
     ],
     "altBenchmark": {
       "symbol": "QQQ",
-      "ret": 0.15729253592147474
+      "ret": 0.15729253592147452
     }
   },
   "guestiesFund": {
@@ -39846,8 +39923,8 @@
       ]
     },
     {
-      "guest": "Keith Rabois",
-      "slug": "keith-rabois",
+      "guest": "Cyan Bowers-Franklin",
+      "slug": "cyan-bowers-franklin",
       "calls": 0,
       "followReturn": null,
       "benchmarkReturn": null,
@@ -39866,8 +39943,8 @@
       "picks": []
     },
     {
-      "guest": "Cyan Bowers-Franklin",
-      "slug": "cyan-bowers-franklin",
+      "guest": "Keith Rabois",
+      "slug": "keith-rabois",
       "calls": 0,
       "followReturn": null,
       "benchmarkReturn": null,
@@ -43763,6 +43840,13 @@
       "date": "2026-11-20T22:14:00.000Z",
       "number": 298,
       "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E298_Ch.mp3?dest-id=1928300"
+    },
+    "E299": {
+      "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+      "link": "https://allinchamathjason.libsyn.com/jensen-grilled-nvidia-under-fire-encryption-panic-warren-buffetts-legacy",
+      "date": "2026-12-05T00:24:00.000Z",
+      "number": 299,
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E299_Ch.mp3?dest-id=1928300"
     }
   },
   "bearBook": [

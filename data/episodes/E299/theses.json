@@ -1,0 +1,79 @@
+[
+  {
+    "id": "E299-nvda-Sacks-0",
+    "episodeId": "E299",
+    "episodeNumber": 299,
+    "episodeDate": "2026-12-05T00:24:00.000Z",
+    "company": "Nvidia",
+    "ticker": "NVDA",
+    "isPublic": true,
+    "host": "Sacks",
+    "stance": "neutral",
+    "conviction": "high",
+    "callType": "view",
+    "excludeReason": null,
+    "scoreNote": null,
+    "sectorProxy": null,
+    "summary": "Sacks argues Jensen Huang is essential to Nvidia's strategic importance in the AI race, that removing him would destabilize the company and hand China an advantage, and that Nvidia's chips give the US a multi-year lead at the infrastructure layer of the AI stack.",
+    "quote": "He created a chip that has given us a multi-year lead in the AI race at that layer of the stack... Nvidia is one of our most important companies. It's certainly one of the most strategic companies in the AI race.",
+    "quoteStartMs": 986562,
+    "topics": [
+      "AI leadership",
+      "geopolitics",
+      "key-man risk",
+      "chip dominance"
+    ],
+    "attributionConfidence": "high"
+  },
+  {
+    "id": "E299-nvda-Chamath-1",
+    "episodeId": "E299",
+    "episodeNumber": 299,
+    "episodeDate": "2026-12-05T00:24:00.000Z",
+    "company": "Nvidia",
+    "ticker": "NVDA",
+    "isPublic": true,
+    "host": "Chamath",
+    "stance": "bear",
+    "conviction": "medium",
+    "callType": "view",
+    "excludeReason": null,
+    "scoreNote": null,
+    "sectorProxy": null,
+    "summary": "Chamath argues that the Jensen Huang controversy has permanently damaged Nvidia's standing — credit markets are flashing risk and not recovering even after his reinstatement — and that suppliers and customers are now hedging against single-source dependency, creating lasting competitive pressure on Nvidia.",
+    "quote": "the world of 3 weeks ago when Jensen was the king of the king of the kings, will not come back even with him at the helm of the company. And you can see that in the financial markets… credit spreads have risen since the announcement to when",
+    "quoteStartMs": 1810376,
+    "topics": [
+      "credit markets",
+      "key-man risk",
+      "supply chain diversification",
+      "valuation"
+    ],
+    "attributionConfidence": "high"
+  },
+  {
+    "id": "E299-bitcoin-Chamath-2",
+    "episodeId": "E299",
+    "episodeNumber": 299,
+    "episodeDate": "2026-12-05T00:24:00.000Z",
+    "company": "Bitcoin",
+    "ticker": null,
+    "isPublic": false,
+    "host": "Chamath",
+    "stance": "bear",
+    "conviction": "medium",
+    "callType": "view",
+    "excludeReason": null,
+    "scoreNote": null,
+    "sectorProxy": null,
+    "summary": "Chamath suggests the smart money now views Bitcoin being hacked/broken via cryptographic advances as a question of 'when, not if,' implying a bearish long-term outlook for Bitcoin's security model.",
+    "quote": "Bitcoin's price behavior tells you that the smart money is now more on the posture of when, not if.",
+    "quoteStartMs": 5118000,
+    "topics": [
+      "cryptography",
+      "quantum computing",
+      "Bitcoin security"
+    ],
+    "attributionConfidence": "high"
+  }
+]
