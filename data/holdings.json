@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T06:03:25.656Z",
+  "generatedAt": "2026-12-10T12:03:45.418Z",
   "holdings": [
     {
       "slug": "nvda",
@@ -19709,13 +19709,13 @@
         "asOf": "2026-12-10",
         "anchorDate": "2025-10-10",
         "basePrice": 428000,
-        "latestPrice": 1273000,
+        "latestPrice": 1268000,
         "returns": {
           "1m": 0.4158878504672897,
           "3m": 0.75,
           "6m": 1.3995327102803738,
           "1y": 2.75,
-          "since": 1.9742990654205608
+          "since": 1.9626168224299065
         },
         "history": [
           [
@@ -19952,7 +19952,7 @@
           ],
           [
             "2026-12-10",
-            1273000
+            1268000
           ]
         ],
         "source": "yahoo"
@@ -20005,13 +20005,13 @@
         "asOf": "2026-12-10",
         "anchorDate": "2026-05-08",
         "basePrice": 268500,
-        "latestPrice": 187200,
+        "latestPrice": 186900,
         "returns": {
           "1m": 0.1005586592178771,
           "3m": -0.14338919925512103,
           "6m": -0.2927374301675978,
           "1y": null,
-          "since": -0.3027932960893855
+          "since": -0.3039106145251397
         },
         "history": [
           [
@@ -20212,7 +20212,7 @@
           ],
           [
             "2026-12-10",
-            187200
+            186900
           ]
         ],
         "source": "yahoo"
@@ -38996,10 +38996,10 @@
         ],
         "entryDate": "2026-05-08",
         "entryPrice": 1686000,
-        "latestPrice": 1274000,
-        "sinceReturn": -0.2443653618030842,
+        "latestPrice": 1268000,
+        "sinceReturn": -0.24792408066429417,
         "benchmarkReturn": -0.01744800845964045,
-        "alpha": -0.22691735334344376,
+        "alpha": -0.23047607220465371,
         "hosts": [
           "Guest"
         ]
@@ -39025,26 +39025,6 @@
         ]
       },
       {
-        "slug": "005930.ks",
-        "company": "Samsung",
-        "ticker": "005930.KS",
-        "sourceSymbol": "005930.KS",
-        "currency": "KRW",
-        "direction": "long",
-        "callTypes": [
-          "explicit_long"
-        ],
-        "entryDate": "2026-05-08",
-        "entryPrice": 268500,
-        "latestPrice": 187200,
-        "sinceReturn": -0.30279329608938543,
-        "benchmarkReturn": -0.01744800845964045,
-        "alpha": -0.285345287629745,
-        "hosts": [
-          "Guest"
-        ]
-      },
-      {
         "slug": "nvda",
         "company": "Nvidia",
         "ticker": "NVDA",
@@ -39060,6 +39040,26 @@
         "sinceReturn": -0.07872650343344656,
         "benchmarkReturn": 0.20761476297592263,
         "alpha": -0.2863412664093692,
+        "hosts": [
+          "Guest"
+        ]
+      },
+      {
+        "slug": "005930.ks",
+        "company": "Samsung",
+        "ticker": "005930.KS",
+        "sourceSymbol": "005930.KS",
+        "currency": "KRW",
+        "direction": "long",
+        "callTypes": [
+          "explicit_long"
+        ],
+        "entryDate": "2026-05-08",
+        "entryPrice": 268500,
+        "latestPrice": 186900,
+        "sinceReturn": -0.3039106145251397,
+        "benchmarkReturn": -0.01744800845964045,
+        "alpha": -0.2864626060654992,
         "hosts": [
           "Guest"
         ]
@@ -39678,9 +39678,9 @@
       "guest": "Brad Gerstner",
       "slug": "brad-gerstner",
       "calls": 4,
-      "followReturn": -0.16172927205868187,
+      "followReturn": -0.1626431194341179,
       "benchmarkReturn": -0.021235024591590185,
-      "alpha": -0.1404942474670917,
+      "alpha": -0.14140809484252773,
       "best": {
         "company": "SpaceX",
         "ticker": "SPCX",
@@ -39714,9 +39714,9 @@
           "slug": "000660.ks",
           "stance": "bull",
           "date": "2026-05-08",
-          "ret": -0.35380710659898473,
+          "ret": -0.35634517766497464,
           "benchmarkReturn": -0.01744800845964045,
-          "alpha": -0.3363590981393443
+          "alpha": -0.3388971692053342
         },
         {
           "company": "Samsung",
@@ -39724,9 +39724,9 @@
           "slug": "005930.ks",
           "stance": "bull",
           "date": "2026-05-08",
-          "ret": -0.30279329608938543,
+          "ret": -0.3039106145251397,
           "benchmarkReturn": -0.01744800845964045,
-          "alpha": -0.285345287629745
+          "alpha": -0.2864626060654992
         }
       ]
     },
