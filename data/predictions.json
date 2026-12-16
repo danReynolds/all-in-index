@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T18:03:28.282Z",
+  "generatedAt": "2026-12-16T00:03:51.110Z",
   "episodes": [
     {
       "id": "E257",
@@ -146,7 +146,7 @@
           "quoteStartMs": 2067000,
           "ticker": "CPER",
           "direction": "up",
-          "sinceReturn": -0.14126898047722344,
+          "sinceReturn": -0.14533622559652937,
           "history": [
             [
               "2026-01-12",
@@ -386,7 +386,7 @@
             ],
             [
               "2026-12-15",
-              31.67
+              31.52
             ]
           ],
           "proxyTicker": null,
@@ -401,7 +401,7 @@
           "quoteStartMs": 2143000,
           "ticker": "IPO",
           "direction": "up",
-          "sinceReturn": -0.07145807517554731,
+          "sinceReturn": -0.07909954564229653,
           "history": [
             [
               "2026-01-12",
@@ -641,7 +641,7 @@
             ],
             [
               "2026-12-15",
-              44.96
+              44.59
             ]
           ],
           "proxyTicker": null,
@@ -656,7 +656,7 @@
           "quoteStartMs": 2172000,
           "ticker": "AMZN",
           "direction": "up",
-          "sinceReturn": 0.03231630624416766,
+          "sinceReturn": 0.017852071245993452,
           "history": [
             [
               "2026-01-12",
@@ -896,7 +896,7 @@
             ],
             [
               "2026-12-15",
-              254.435
+              250.87
             ]
           ],
           "proxyTicker": null,
@@ -1041,7 +1041,7 @@
           "quoteStartMs": 3628000,
           "ticker": "TSLA",
           "direction": null,
-          "sinceReturn": -0.17745456165359935,
+          "sinceReturn": -0.18438168210976474,
           "history": [
             [
               "2026-01-12",
@@ -1281,7 +1281,7 @@
             ],
             [
               "2026-12-15",
-              369.29
+              366.18
             ]
           ],
           "proxyTicker": null,
@@ -1348,7 +1348,7 @@
           "quoteStartMs": 3990000,
           "ticker": "HOOD",
           "direction": "up",
-          "sinceReturn": -0.5412741657772022,
+          "sinceReturn": -0.5421859812647376,
           "history": [
             [
               "2026-01-12",
@@ -1588,7 +1588,7 @@
             ],
             [
               "2026-12-15",
-              45.87
+              45.78
             ]
           ],
           "proxyTicker": null,
@@ -1596,11 +1596,11 @@
           "basket": [
             {
               "ticker": "HOOD",
-              "sinceReturn": -0.4518379850238257
+              "sinceReturn": -0.4560074880871341
             },
             {
               "ticker": "COIN",
-              "sinceReturn": -0.6307103465305787
+              "sinceReturn": -0.628364474442341
             }
           ]
         },
@@ -1639,7 +1639,7 @@
           "quoteStartMs": 4264000,
           "ticker": "USO",
           "direction": "down",
-          "sinceReturn": 0.7800418702023726,
+          "sinceReturn": 0.7779483600837402,
           "history": [
             [
               "2026-01-12",
@@ -1879,7 +1879,7 @@
             ],
             [
               "2026-12-15",
-              127.54
+              127.39
             ]
           ],
           "proxyTicker": null,
@@ -1907,7 +1907,7 @@
           "quoteStartMs": 4361000,
           "ticker": "NFLX",
           "direction": "down",
-          "sinceReturn": -0.3476121239234985,
+          "sinceReturn": -0.3449278604182977,
           "history": [
             [
               "2026-01-12",
@@ -2147,7 +2147,7 @@
             ],
             [
               "2026-12-15",
-              58.33
+              58.57
             ]
           ],
           "proxyTicker": null,
@@ -2201,7 +2201,7 @@
           "quoteStartMs": 4801000,
           "ticker": "IPO",
           "direction": "up",
-          "sinceReturn": -0.07145807517554731,
+          "sinceReturn": -0.07909954564229653,
           "history": [
             [
               "2026-01-12",
@@ -2441,7 +2441,7 @@
             ],
             [
               "2026-12-15",
-              44.96
+              44.59
             ]
           ],
           "proxyTicker": null,
@@ -2659,7 +2659,7 @@
           "quoteStartMs": 1742000,
           "ticker": "TSLA",
           "direction": "up",
-          "sinceReturn": 0.12163938530595966,
+          "sinceReturn": 0.11228164578104452,
           "history": [
             [
               "2025-01-06",
@@ -2883,7 +2883,7 @@
             ],
             [
               "2026-12-15",
-              112.16
+              111.23
             ]
           ],
           "proxyTicker": null,
@@ -2891,11 +2891,11 @@
           "basket": [
             {
               "ticker": "TSLA",
-              "sinceReturn": -0.1015934801119085
+              "sinceReturn": -0.10915946965089406
             },
             {
               "ticker": "GOOGL",
-              "sinceReturn": 0.3448722507238278
+              "sinceReturn": 0.3337227612129831
             }
           ]
         },
@@ -2934,7 +2934,7 @@
           "quoteStartMs": 2487000,
           "ticker": "BA",
           "direction": "down",
-          "sinceReturn": 0.3121354108541818,
+          "sinceReturn": 0.29712466447502545,
           "history": [
             [
               "2025-01-06",
@@ -3158,7 +3158,7 @@
             ],
             [
               "2026-12-15",
-              131.21
+              129.71
             ]
           ],
           "proxyTicker": null,
@@ -3166,15 +3166,15 @@
           "basket": [
             {
               "ticker": "BA",
-              "sinceReturn": -0.1179002225084904
+              "sinceReturn": -0.120681578639185
             },
             {
               "ticker": "LMT",
-              "sinceReturn": 0.2847639484978542
+              "sinceReturn": 0.26227467811158806
             },
             {
               "ticker": "RTX",
-              "sinceReturn": 0.7695425065731815
+              "sinceReturn": 0.7497808939526732
             }
           ]
         },
@@ -3304,7 +3304,7 @@
           "quoteStartMs": 4449000,
           "ticker": "MU",
           "direction": "up",
-          "sinceReturn": 6.759772315131976,
+          "sinceReturn": 6.488011283497884,
           "history": [
             [
               "2025-01-06",
@@ -3528,7 +3528,7 @@
             ],
             [
               "2026-12-15",
-              770.235
+              743.26
             ]
           ],
           "proxyTicker": null,
@@ -3556,7 +3556,7 @@
           "quoteStartMs": 4660000,
           "ticker": "KWEB",
           "direction": "up",
-          "sinceReturn": -0.23025974025974022,
+          "sinceReturn": -0.23727623727623723,
           "history": [
             [
               "2025-01-06",
@@ -3780,7 +3780,7 @@
             ],
             [
               "2026-12-15",
-              21.9299
+              21.73
             ]
           ],
           "proxyTicker": null,
