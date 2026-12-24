@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:03:03.314Z",
+  "generatedAt": "2026-12-24T12:03:09.592Z",
   "episodes": [
     {
       "id": "E257",
@@ -405,7 +405,7 @@
           "quoteStartMs": 2143000,
           "ticker": "IPO",
           "direction": "up",
-          "sinceReturn": -0.015282940933498594,
+          "sinceReturn": 0.006815365551424995,
           "history": [
             [
               "2026-01-12",
@@ -648,8 +648,8 @@
               49.24
             ],
             [
-              "2026-12-22",
-              47.68
+              "2026-12-23",
+              48.75
             ]
           ],
           "proxyTicker": null,
@@ -1364,7 +1364,7 @@
           "quoteStartMs": 3990000,
           "ticker": "HOOD",
           "direction": "up",
-          "sinceReturn": -0.47981692501339585,
+          "sinceReturn": -0.47553590736667095,
           "history": [
             [
               "2026-01-12",
@@ -1607,8 +1607,8 @@
               50.39
             ],
             [
-              "2026-12-22",
-              52.02
+              "2026-12-23",
+              52.45
             ]
           ],
           "proxyTicker": null,
@@ -1616,11 +1616,11 @@
           "basket": [
             {
               "ticker": "HOOD",
-              "sinceReturn": -0.3591729067392784
+              "sinceReturn": -0.35534377127297473
             },
             {
               "ticker": "COIN",
-              "sinceReturn": -0.6004609432875133
+              "sinceReturn": -0.5957280434603671
             }
           ]
         },
@@ -2229,7 +2229,7 @@
           "quoteStartMs": 4801000,
           "ticker": "IPO",
           "direction": "up",
-          "sinceReturn": -0.015282940933498594,
+          "sinceReturn": 0.006815365551424995,
           "history": [
             [
               "2026-01-12",
@@ -2472,8 +2472,8 @@
               49.24
             ],
             [
-              "2026-12-22",
-              47.68
+              "2026-12-23",
+              48.75
             ]
           ],
           "proxyTicker": null,
@@ -3588,7 +3588,7 @@
           "quoteStartMs": 4660000,
           "ticker": "KWEB",
           "direction": "up",
-          "sinceReturn": -0.22042822042822036,
+          "sinceReturn": -0.21305721305721295,
           "history": [
             [
               "2025-01-06",
@@ -3811,8 +3811,8 @@
               22.01
             ],
             [
-              "2026-12-22",
-              22.21
+              "2026-12-23",
+              22.42
             ]
           ],
           "proxyTicker": null,
