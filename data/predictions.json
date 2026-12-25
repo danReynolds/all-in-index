@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T18:03:07.802Z",
+  "generatedAt": "2026-12-25T00:03:19.838Z",
   "episodes": [
     {
       "id": "E257",
@@ -146,7 +146,7 @@
           "quoteStartMs": 2067000,
           "ticker": "CPER",
           "direction": "up",
-          "sinceReturn": -0.11279826464208252,
+          "sinceReturn": -0.11198481561822132,
           "history": [
             [
               "2026-01-12",
@@ -342,7 +342,7 @@
             ],
             [
               "2026-12-24",
-              32.72
+              32.75
             ]
           ],
           "proxyTicker": null,
@@ -357,7 +357,7 @@
           "quoteStartMs": 2143000,
           "ticker": "IPO",
           "direction": "up",
-          "sinceReturn": 0.01445683601817422,
+          "sinceReturn": 0.008655514250309795,
           "history": [
             [
               "2026-01-12",
@@ -553,7 +553,7 @@
             ],
             [
               "2026-12-24",
-              49.12
+              48.8391
             ]
           ],
           "proxyTicker": null,
@@ -1893,7 +1893,7 @@
           "quoteStartMs": 4801000,
           "ticker": "IPO",
           "direction": "up",
-          "sinceReturn": 0.01445683601817422,
+          "sinceReturn": 0.008655514250309795,
           "history": [
             [
               "2026-01-12",
@@ -2089,7 +2089,7 @@
             ],
             [
               "2026-12-24",
-              49.12
+              48.8391
             ]
           ],
           "proxyTicker": null,
@@ -2582,7 +2582,7 @@
           "quoteStartMs": 2487000,
           "ticker": "BA",
           "direction": "down",
-          "sinceReturn": 0.3810511617320153,
+          "sinceReturn": 0.3810711863671404,
           "history": [
             [
               "2025-01-06",
@@ -2814,7 +2814,7 @@
           "basket": [
             {
               "ticker": "BA",
-              "sinceReturn": -0.05088417847523128
+              "sinceReturn": -0.050122965218409664
             },
             {
               "ticker": "LMT",
@@ -2822,7 +2822,7 @@
             },
             {
               "ticker": "RTX",
-              "sinceReturn": 0.8532865907099038
+              "sinceReturn": 0.8525854513584575
             }
           ]
         },
@@ -3204,7 +3204,7 @@
           "quoteStartMs": 4660000,
           "ticker": "KWEB",
           "direction": "up",
-          "sinceReturn": -0.2072657072657072,
+          "sinceReturn": -0.20779220779220775,
           "history": [
             [
               "2025-01-06",
@@ -3428,7 +3428,7 @@
             ],
             [
               "2026-12-24",
-              22.585
+              22.57
             ]
           ],
           "proxyTicker": null,
